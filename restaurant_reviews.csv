@@ -1,0 +1,1001 @@
+review_id,customer_name,review_text,rating,review_date,meal_type,meal_amount,number_ordered,sum_meal_ordered,restaurant_location,delivery_type,reviewed_on
+1,David Wilson,the shawarma Was excellent. The staff were courteous. I will tell my family about this place,5,2026-04-12,Shawarma,3285.97,14,46003.579999999994,Kaduna,Dine-in,TripAdvisor
+2,Bob Smith,the sandwich Was worth every naira. The service was prompt. I will definitely come back,4,2026-07-04,Sandwich,2881.01,3,8643.03,Benin City,pick_up,Twitter
+3,Grace Lee,the jollof rice Was cold and bland. The staff were friendly. I will tell my family about this place,5,2026-01-24,Jollof Rice,5705.14,14,79871.96,Owerri,pick_up,Restaurant App
+4,Eva Martinez,the sandwich Was above average. The staff were professional. I would recommend this place to my friends,5,2026-05-07,Sandwich,2579.35,8,20634.8,Lagos,pick_up,Facebook
+5,Alice Johnson,the jollof rice Was hot and tasty. Customer service was excellent. Five stars from me,4,2026-08-12,Jollof Rice,4871.19,10,48711.899999999994,Owerri,Dine-in,Twitter
+6,Olivia Adams,the chicken Was worth every naira. Customer service was excellent. I will tell my family about this place,4,2026-06-27,Chicken,6473.12,4,25892.48,Enugu,pick_up,Instagram
+7,Bob Smith,the chicken was okay but could be improved. the service was average. It was an accepetable experience,3,2026-11-24,Chicken,4452.56,3,13357.68,Owerri,pick_up,Google
+8,Alice Johnson,the grilled fish Was above average. The service was prompt. I will definitely come back,5,2026-03-03,Grilled fish,7398.1,9,66582.90000000001,Jos,Dine-in,Facebook
+9,Jackie Lewis,the shawarma Was hot and tasty. The service was excellent. I would recommend this place to my friends,4,2026-11-12,Shawarma,3128.15,4,12512.6,Enugu,pick_up,Facebook
+10,Mia Scott,the shawarma Was worth every naira. The staff were helpful. Five stars from me,4,2026-04-09,Shawarma,2726.51,3,8179.530000000001,Jos,Delivery,Facebook
+11,Karen Young,the chicken Was fresh. The staff were professional. I will definitely come back,5,2026-10-27,Chicken,6608.68,4,26434.72,Lagos,pick_up,Instagram
+12,Noah Green,the pizza Was hot and tasty. The waiter was attentive. I will be returning soon,4,2026-10-14,Pizza,5673.14,15,85097.1,Abuja,Dine-in,Facebook
+13,Grace Lee,the grilled fish Was hot and tasty. The service was excellent. I had a great experience,4,2026-10-02,Grilled fish,6514.01,7,45598.07,Port Harcourt,Dine-in,Google
+14,Eva Martinez,the jollof rice was okay but could be improved. the service was average. It was an accepetable experience,3,2026-11-16,Jollof Rice,5291.56,12,63498.72,Ibadan,Delivery,TripAdvisor
+15,Quinn Nelson,the chicken Was above average. The staff were professional. I had a great experience,4,2026-05-04,Chicken,5763.97,9,51875.73,Benin City,Dine-in,Twitter
+16,Noah Green,the burger Was cooked perfectly. The service was prompt. Five stars from me,5,2026-07-28,Burger,4790.47,5,23952.350000000002,Kano,Dine-in,Google
+17,Charlie Brown,the shawarma Was cooked perfectly. The service was prompt. I had a great experience,5,2026-02-08,Shawarma,2541.75,8,20334.0,Ibadan,Dine-in,Restaurant App
+18,David Wilson,the chicken The food was not up to my expectations. Customer service was poor. I will not be coming back,2,2026-02-07,Chicken,6448.1,9,58032.9,Benin City,Dine-in,TripAdvisor
+19,Bob Smith,the salad Was above average. The staff were friendly. I had a great experience,5,2026-05-03,Salad,2517.45,6,15104.699999999999,Benin City,pick_up,Restaurant App
+20,Charlie Brown,the chicken was okay but could be improved. the service was average. It was an accepetable experience,3,2026-09-04,Chicken,5665.34,14,79314.76000000001,Jos,pick_up,Instagram
+21,Tina Perez,the soup Was above average. The staff were polite. I had a great experience,5,2026-11-01,Soup,2711.39,12,32536.68,Kano,pick_up,Facebook
+22,Charlie Brown,the pizza Was worth every naira. The service was excellent. I would recommend this place to my friends,5,2026-05-23,Pizza,4319.98,8,34559.84,Port Harcourt,Delivery,TripAdvisor
+23,Samuel Mitchell,the chicken The food was cold. The waiter was inattentive. I will tell my friends to avoid this place,1,2026-11-11,Chicken,4555.26,1,4555.26,Port Harcourt,Dine-in,TripAdvisor
+24,Grace Lee,the burger Was worth every naira. The staff were professional. I will tell my family about this place,5,2026-03-03,Burger,3862.71,5,19313.55,Benin City,Dine-in,Facebook
+25,David Wilson,the shawarma Exceeded my expectations. Customer service was excellent. I will definitely come back,4,2026-10-13,Shawarma,3602.95,12,43235.399999999994,Abuja,Dine-in,Google
+26,Alice Johnson,the shawarma Was excellent. The waiter was attentive. I will be returning soon,5,2026-10-08,Shawarma,3083.78,12,37005.36,Owerri,Delivery,Twitter
+27,Samuel Mitchell,the grilled fish Was worth every naira. The staff were professional. I will definitely come back,4,2026-09-03,Grilled fish,5940.17,1,5940.17,Owerri,pick_up,Google
+28,Olivia Adams,the sandwich Was cold and bland. Customer service was excellent. Five stars from me,5,2026-12-02,Sandwich,2090.22,14,29263.079999999998,Lagos,Delivery,Google
+29,Bob Smith,the burger The food was not up to my expectations. The service was unsatisfactory. I will tell my friends to avoid this place,2,2026-11-08,Burger,5372.98,2,10745.96,Kano,Delivery,TripAdvisor
+30,Charlie Brown,the shawarma was okay but could be improved. the service was average. It was an accepetable experience,3,2026-11-14,Shawarma,3442.14,3,10326.42,Kano,Delivery,Instagram
+31,Charlie Brown,the jollof rice Was cooked perfectly. The staff were professional. Five stars from me,4,2026-07-29,Jollof Rice,4648.0,13,60424.0,Owerri,Dine-in,Google
+32,Rachel Carter,the pizza Was worth every naira. Customer service was excellent. I would recommend this place to my friends,5,2025-12-22,Pizza,6105.71,1,6105.71,Kano,pick_up,Facebook
+33,Olivia Adams,the burger was okay but could be improved. the service was average. It was an accepetable experience,3,2026-12-13,Burger,3847.96,15,57719.4,Owerri,pick_up,Facebook
+34,Rachel Carter,the pasta Was cooked perfectly. The staff were helpful. I had a great experience,5,2026-02-07,Pasta,4768.71,3,14306.130000000001,Lagos,pick_up,Instagram
+35,Charlie Brown,the chicken was okay but could be improved. the service was average. It was an accepetable experience,3,2026-05-11,Chicken,6031.2,13,78405.59999999999,Jos,Dine-in,TripAdvisor
+36,Jackie Lewis,the grilled fish Was excellent. The staff were polite. I will be returning soon,5,2026-04-24,Grilled fish,6322.47,1,6322.47,Benin City,Dine-in,Restaurant App
+37,Rachel Carter,the salad was okay but could be improved. the service was average. It was an accepetable experience,3,2026-07-31,Salad,2325.79,7,16280.529999999999,Kaduna,Delivery,TripAdvisor
+38,Eva Martinez,the soup Was worth every naira. The staff were helpful. I will definitely come back,4,2026-06-12,Soup,2516.59,8,20132.72,Ibadan,Dine-in,Instagram
+39,Karen Young,the pizza Exceeded my expectations. Customer service was excellent. I will definitely come back,5,2026-11-19,Pizza,5196.88,8,41575.04,Ibadan,Delivery,Restaurant App
+40,Frank Thomas,the sandwich Was cooked perfectly. The staff were courteous. I will definitely come back,4,2026-11-21,Sandwich,2483.99,8,19871.92,Owerri,pick_up,Google
+41,Alice Johnson,the jollof rice Was cold and bland. Customer service was excellent. I will tell my family about this place,4,2026-05-16,Jollof Rice,5272.54,2,10545.08,Jos,pick_up,TripAdvisor
+42,Bob Smith,the shawarma Was fresh. The staff were friendly. I will tell my family about this place,5,2026-07-21,Shawarma,3193.53,6,19161.18,Enugu,Dine-in,Google
+43,Charlie Brown,the burger The food was bland. The staff were rude. I will be leaving a negative review,2,2026-04-25,Burger,4927.19,1,4927.19,Owerri,pick_up,Twitter
+44,Karen Young,the chicken Exceeded my expectations. The service was prompt. I will definitely come back,5,2026-05-22,Chicken,5788.39,7,40518.73,Kano,pick_up,TripAdvisor
+45,Alice Johnson,the salad was okay but could be improved. the service was average. It was an accepetable experience,3,2026-03-24,Salad,3023.84,6,18143.04,Owerri,pick_up,Restaurant App
+46,Tina Perez,the soup was okay but could be improved. the service was average. It was an accepetable experience,3,2026-09-04,Soup,2742.08,12,32904.96,Jos,pick_up,TripAdvisor
+47,Eva Martinez,the sandwich Was fresh. The staff were professional. I would recommend this place to my friends,5,2026-01-13,Sandwich,2122.01,5,10610.050000000001,Kano,Delivery,Google
+48,Alice Johnson,the sandwich Was excellent. The staff were friendly. I had a great experience,5,2026-01-19,Sandwich,2885.86,1,2885.86,Port Harcourt,Dine-in,Instagram
+49,David Wilson,the jollof rice Was above average. The staff were professional. I would recommend this place to my friends,5,2026-08-09,Jollof Rice,6001.4,14,84019.59999999999,Lagos,Dine-in,Facebook
+50,Charlie Brown,the chicken Exceeded my expectations. The staff were friendly. I will tell my family about this place,5,2026-01-16,Chicken,4584.27,8,36674.16,Kano,Delivery,Facebook
+51,Alice Johnson,the salad Was above average. The service was excellent. Five stars from me,5,2026-06-23,Salad,2973.96,5,14869.8,Enugu,Dine-in,TripAdvisor
+52,Alice Johnson,the pizza Was hot and tasty. The service was prompt. I had a great experience,5,2026-06-29,Pizza,7698.84,11,84687.24,Ibadan,pick_up,Twitter
+53,Alice Johnson,the burger Was amazing. The staff were professional. Five stars from me,4,2026-07-06,Burger,3706.17,1,3706.17,Lagos,Delivery,TripAdvisor
+54,Mia Scott,the burger Was worth every naira. The waiter was attentive. I would recommend this place to my friends,4,2026-11-06,Burger,4218.64,9,37967.76,Port Harcourt,Dine-in,Twitter
+55,Frank Thomas,the jollof rice Was excellent. The staff were friendly. Five stars from me,4,2026-03-04,Jollof Rice,4042.56,8,32340.48,Ibadan,Dine-in,Google
+56,David Wilson,the burger Was cold and bland. The staff were polite. I will be returning soon,5,2026-06-15,Burger,5101.53,9,45913.77,Port Harcourt,Delivery,Restaurant App
+57,Frank Thomas,the jollof rice Was cold and bland. The service was excellent. I will be returning soon,5,2026-07-10,Jollof Rice,4774.33,12,57291.96,Port Harcourt,pick_up,Google
+58,Bob Smith,the shawarma Was excellent. Customer service was excellent. I will tell my family about this place,5,2026-04-16,Shawarma,3606.24,8,28849.92,Enugu,pick_up,Instagram
+59,Bob Smith,the soup Was cooked perfectly. The waiter was attentive. I had a great experience,5,2026-03-14,Soup,2565.37,7,17957.59,Port Harcourt,pick_up,TripAdvisor
+60,Alice Johnson,the grilled fish Was worth every naira. The staff were polite. I had a great experience,5,2026-07-07,Grilled fish,7893.62,9,71042.58,Kaduna,pick_up,TripAdvisor
+61,Grace Lee,the pizza Was cold and bland. The waiter was attentive. I will tell my family about this place,4,2026-05-05,Pizza,6524.34,2,13048.68,Kaduna,pick_up,TripAdvisor
+62,Hannah White,the chicken Was hot and tasty. The staff were polite. I will be returning soon,4,2026-11-27,Chicken,4108.03,15,61620.45,Enugu,Delivery,Google
+63,Alice Johnson,the grilled fish Was worth every naira. The service was prompt. Five stars from me,4,2026-09-29,Grilled fish,6159.89,2,12319.78,Port Harcourt,pick_up,Twitter
+64,Alice Johnson,the burger Was worth every naira. The staff were friendly. I had a great experience,5,2026-10-09,Burger,3882.91,5,19414.55,Lagos,Dine-in,Google
+65,Paul Baker,the salad The food was not worth the price. The staff were rude. I had a terrible experience,2,2026-08-07,Salad,3236.12,15,48541.799999999996,Abuja,pick_up,Restaurant App
+66,Bob Smith,the shawarma was okay but could be improved. the service was average. It was an accepetable experience,3,2026-08-21,Shawarma,4418.31,15,66274.65000000001,Kaduna,Delivery,Google
+67,Quinn Nelson,the pasta Was worth every naira. The staff were polite. I had a great experience,5,2026-07-07,Pasta,5776.84,5,28884.2,Ibadan,Delivery,Google
+68,David Wilson,the burger Was above average. The staff were professional. I will tell my family about this place,5,2026-12-11,Burger,4552.18,8,36417.44,Kaduna,Delivery,Restaurant App
+69,Jackie Lewis,the pizza Was above average. The waiter was attentive. I will be returning soon,5,2026-04-11,Pizza,5556.64,5,27783.2,Owerri,Dine-in,Google
+70,Alice Johnson,the salad Was above average. The service was prompt. I will definitely come back,4,2026-01-13,Salad,2383.47,10,23834.699999999997,Owerri,Delivery,TripAdvisor
+71,Quinn Nelson,the shawarma Was hot and tasty. The staff were friendly. I will definitely come back,5,2026-01-27,Shawarma,3248.74,13,42233.619999999995,Owerri,pick_up,Google
+72,Bob Smith,the chicken Was amazing. The staff were friendly. I will be returning soon,5,2026-10-21,Chicken,6347.78,15,95216.7,Lagos,Delivery,TripAdvisor
+73,Alice Johnson,the pasta Was above average. The service was excellent. I had a great experience,4,2026-04-10,Pasta,4304.17,10,43041.7,Port Harcourt,Delivery,Google
+74,Jackie Lewis,the grilled fish The food was bland. The staff were unhelpful. I will be leaving a negative review,2,2026-12-16,Grilled fish,6744.17,6,40465.020000000004,Jos,Delivery,Facebook
+75,Eva Martinez,the soup was okay but could be improved. the service was average. It was an accepetable experience,3,2025-12-26,Soup,2423.79,12,29085.48,Benin City,Delivery,Twitter
+76,Ian Harris,the pasta The food was bland. The staff were rude. I will tell my friends to avoid this place,2,2026-08-26,Pasta,3092.28,13,40199.64,Enugu,Dine-in,TripAdvisor
+77,Alice Johnson,the pizza Was above average. Customer service was excellent. I will be returning soon,4,2026-02-09,Pizza,7376.58,11,81142.38,Kano,Dine-in,Facebook
+78,Noah Green,the sandwich Was excellent. Customer service was excellent. I had a great experience,5,2026-11-01,Sandwich,1640.31,5,8201.55,Owerri,Dine-in,Facebook
+79,Liam King,the shawarma Exceeded my expectations. The staff were helpful. I will definitely come back,5,2026-09-27,Shawarma,2872.98,9,25856.82,Enugu,Dine-in,TripAdvisor
+80,Noah Green,the jollof rice The food was disappointing. The staff were unprofessional. I will not be coming back,2,2026-03-07,Jollof Rice,4508.97,7,31562.79,Lagos,Delivery,Instagram
+81,David Wilson,the grilled fish Was excellent. The service was prompt. I will tell my family about this place,5,2026-01-17,Grilled fish,5501.61,5,27508.05,Enugu,Delivery,Google
+82,Bob Smith,the chicken Was fresh. The staff were polite. I will definitely come back,4,2026-07-29,Chicken,6184.37,15,92765.55,Owerri,Delivery,Facebook
+83,Olivia Adams,the grilled fish Was cooked perfectly. The staff were professional. I will be returning soon,5,2026-01-31,Grilled fish,7724.93,9,69524.37,Enugu,Dine-in,Facebook
+84,Bob Smith,the shawarma Was cooked perfectly. The staff were courteous. I will be returning soon,5,2026-03-21,Shawarma,2677.09,14,37479.26,Port Harcourt,Delivery,Google
+85,Rachel Carter,the salad Was cold and bland. The waiter was attentive. I will tell my family about this place,4,2026-06-27,Salad,3783.77,11,41621.47,Kano,Dine-in,Twitter
+86,Charlie Brown,the salad Was above average. The staff were helpful. Five stars from me,4,2026-05-23,Salad,2241.22,6,13447.32,Enugu,Delivery,Instagram
+87,Noah Green,the soup Was worth every naira. The staff were helpful. I will be returning soon,5,2026-04-25,Soup,3858.44,7,27009.08,Ibadan,pick_up,Instagram
+88,Charlie Brown,the sandwich Was excellent. The staff were polite. I will be returning soon,5,2026-04-16,Sandwich,2030.42,8,16243.36,Jos,Delivery,Twitter
+89,Charlie Brown,the pasta The food was bland. The service was unsatisfactory. I would not recommend this place to anyone,1,2026-03-19,Pasta,5869.74,5,29348.699999999997,Ibadan,pick_up,Google
+90,Bob Smith,the jollof rice was okay but could be improved. the service was average. It was an accepetable experience,3,2026-11-05,Jollof Rice,4962.59,8,39700.72,Owerri,Delivery,Restaurant App
+91,David Wilson,the soup Was above average. The staff were polite. I will tell my family about this place,4,2026-02-14,Soup,3724.79,2,7449.58,Lagos,Delivery,Facebook
+92,Bob Smith,the burger Was excellent. The staff were polite. I will definitely come back,5,2026-09-29,Burger,4266.62,3,12799.86,Ibadan,Dine-in,Twitter
+93,Grace Lee,the pizza was okay but could be improved. the service was average. It was an accepetable experience,3,2026-05-27,Pizza,4563.03,15,68445.45,Enugu,Delivery,Instagram
+94,Karen Young,the shawarma Was excellent. The staff were friendly. I will be returning soon,5,2026-02-18,Shawarma,3470.67,7,24294.690000000002,Ibadan,Delivery,TripAdvisor
+95,Jackie Lewis,the chicken Was excellent. The staff were professional. I had a great experience,4,2026-08-10,Chicken,4181.05,12,50172.600000000006,Lagos,Delivery,Facebook
+96,David Wilson,the sandwich Was cold and bland. The service was excellent. I had a great experience,4,2026-08-18,Sandwich,1814.56,3,5443.68,Ibadan,Dine-in,TripAdvisor
+97,Samuel Mitchell,the sandwich The food was bland. The staff were rude. I will not be coming back,2,2026-11-19,Sandwich,2031.81,9,18286.29,Kaduna,Dine-in,Google
+98,Olivia Adams,the soup The food was not fresh. Customer service was poor. I would not recommend this place to anyone,1,2026-02-22,Soup,3177.6,4,12710.4,Enugu,Dine-in,Instagram
+99,Rachel Carter,the jollof rice Exceeded my expectations. The staff were helpful. I will definitely come back,4,2026-08-06,Jollof Rice,4972.77,4,19891.08,Benin City,Delivery,Facebook
+100,Charlie Brown,the sandwich Was cold and bland. The staff were friendly. I would recommend this place to my friends,5,2026-08-02,Sandwich,2261.09,13,29394.170000000002,Enugu,Delivery,Facebook
+101,Noah Green,the salad Was cold and bland. The staff were courteous. I had a great experience,5,2026-06-24,Salad,2273.98,6,13643.880000000001,Benin City,Dine-in,TripAdvisor
+102,Charlie Brown,the grilled fish Was excellent. The staff were helpful. Five stars from me,4,2026-11-13,Grilled fish,6064.46,9,54580.14,Benin City,Delivery,Twitter
+103,Eva Martinez,the soup The food was not worth the price. The waiter was inattentive. I will tell my friends to avoid this place,2,2026-08-03,Soup,2416.37,12,28996.44,Benin City,pick_up,Restaurant App
+104,Jackie Lewis,the pizza Was fresh. The service was excellent. I had a great experience,5,2026-10-19,Pizza,4710.1,4,18840.4,Benin City,pick_up,Restaurant App
+105,Bob Smith,the salad was okay but could be improved. the service was average. It was an accepetable experience,3,2026-12-03,Salad,2085.14,4,8340.56,Jos,Dine-in,Instagram
+106,Samuel Mitchell,the pizza Exceeded my expectations. The service was excellent. I will definitely come back,4,2026-08-24,Pizza,5908.54,15,88628.1,Owerri,Dine-in,Twitter
+107,Ian Harris,the salad was okay but could be improved. the service was average. It was an accepetable experience,3,2026-05-13,Salad,3757.84,14,52609.76,Kano,Dine-in,Restaurant App
+108,Liam King,the grilled fish Was above average. The waiter was attentive. I will be returning soon,4,2026-05-30,Grilled fish,6466.25,15,96993.75,Enugu,Delivery,Restaurant App
+109,Charlie Brown,the pasta Was amazing. The staff were helpful. I had a great experience,5,2026-11-12,Pasta,3518.36,1,3518.36,Port Harcourt,pick_up,Restaurant App
+110,Eva Martinez,the grilled fish Was excellent. The staff were professional. Five stars from me,4,2026-12-18,Grilled fish,6950.38,2,13900.76,Port Harcourt,Dine-in,Twitter
+111,Karen Young,the shawarma The food was cold. The service was unsatisfactory. I had a terrible experience,1,2026-05-14,Shawarma,4199.91,4,16799.64,Kano,Dine-in,Google
+112,David Wilson,the jollof rice was okay but could be improved. the service was average. It was an accepetable experience,3,2026-03-02,Jollof Rice,5799.67,10,57996.7,Abuja,pick_up,Facebook
+113,Alice Johnson,the grilled fish was okay but could be improved. the service was average. It was an accepetable experience,3,2026-03-02,Grilled fish,5414.9,13,70393.7,Owerri,Dine-in,Instagram
+114,Bob Smith,the pasta Was worth every naira. The staff were polite. I would recommend this place to my friends,5,2026-06-03,Pasta,5107.94,7,35755.579999999994,Abuja,pick_up,TripAdvisor
+115,Charlie Brown,the chicken Was excellent. The staff were friendly. I will tell my family about this place,4,2026-10-04,Chicken,4936.53,7,34555.71,Ibadan,Delivery,Google
+116,David Wilson,the shawarma Was fresh. The waiter was attentive. I had a great experience,4,2026-04-17,Shawarma,3626.53,6,21759.18,Lagos,Delivery,Google
+117,Rachel Carter,the salad Was above average. The service was excellent. I would recommend this place to my friends,5,2026-02-10,Salad,3974.38,12,47692.56,Lagos,pick_up,Instagram
+118,Charlie Brown,the jollof rice Was above average. The service was prompt. Five stars from me,5,2026-04-16,Jollof Rice,6131.71,3,18395.13,Owerri,Delivery,Restaurant App
+119,Alice Johnson,the burger was okay but could be improved. the service was average. It was an accepetable experience,3,2026-10-22,Burger,4204.23,6,25225.379999999997,Lagos,pick_up,TripAdvisor
+120,Quinn Nelson,the burger The food was not worth the price. The staff were rude. I will not be coming back,2,2026-04-09,Burger,4775.04,13,62075.52,Abuja,pick_up,TripAdvisor
+121,Rachel Carter,the grilled fish Was excellent. The service was excellent. I will tell my family about this place,5,2026-09-04,Grilled fish,7956.48,8,63651.84,Jos,Dine-in,Instagram
+122,Alice Johnson,the pizza Was fresh. The waiter was attentive. I will be returning soon,4,2026-09-27,Pizza,4258.51,10,42585.100000000006,Jos,pick_up,Twitter
+123,Eva Martinez,the burger Was fresh. The staff were courteous. I will be returning soon,4,2026-09-21,Burger,3519.57,2,7039.14,Enugu,Delivery,Google
+124,David Wilson,the chicken Exceeded my expectations. The staff were polite. I had a great experience,4,2026-06-11,Chicken,5252.45,10,52524.5,Enugu,Delivery,TripAdvisor
+125,Quinn Nelson,the soup The food was disappointing. The staff were unprofessional. I would not recommend this place to anyone,2,2026-06-27,Soup,3073.24,7,21512.68,Owerri,Dine-in,Restaurant App
+126,Samuel Mitchell,the grilled fish Was cooked perfectly. The waiter was attentive. I would recommend this place to my friends,5,2026-03-03,Grilled fish,5784.61,4,23138.44,Ibadan,pick_up,Restaurant App
+127,Alice Johnson,the sandwich Was excellent. The staff were professional. Five stars from me,4,2026-12-01,Sandwich,2714.41,5,13572.05,Benin City,Delivery,Twitter
+128,Charlie Brown,the chicken Was cooked perfectly. Customer service was excellent. I will definitely come back,5,2026-04-30,Chicken,4910.76,6,29464.56,Kano,Dine-in,Google
+129,Alice Johnson,the burger The food was overcooked. The staff were discourteous. I had a terrible experience,2,2026-07-02,Burger,4246.62,9,38219.58,Jos,Dine-in,Restaurant App
+130,Bob Smith,the sandwich The food was bland. The service was slow. I had a terrible experience,2,2026-03-24,Sandwich,2563.49,9,23071.409999999996,Abuja,Dine-in,Restaurant App
+131,Hannah White,the sandwich was okay but could be improved. the service was average. It was an accepetable experience,3,2026-02-25,Sandwich,2946.46,14,41250.44,Kaduna,Delivery,Twitter
+132,Eva Martinez,the jollof rice Was fresh. The service was excellent. I would recommend this place to my friends,5,2026-04-28,Jollof Rice,4804.13,5,24020.65,Abuja,Delivery,Twitter
+133,Quinn Nelson,the salad Exceeded my expectations. The service was excellent. Five stars from me,4,2026-01-20,Salad,2474.0,7,17318.0,Lagos,Dine-in,Instagram
+134,Alice Johnson,the jollof rice Was above average. The waiter was attentive. Five stars from me,5,2025-12-31,Jollof Rice,5751.36,1,5751.36,Abuja,Delivery,Twitter
+135,Grace Lee,the grilled fish The food was bland. The staff were discourteous. I will not be coming back,1,2026-07-31,Grilled fish,7572.61,10,75726.09999999999,Enugu,Delivery,TripAdvisor
+136,Samuel Mitchell,the salad Was worth every naira. The staff were professional. I had a great experience,5,2026-10-01,Salad,2850.5,1,2850.5,Kaduna,pick_up,Restaurant App
+137,Bob Smith,the burger Was hot and tasty. The staff were friendly. Five stars from me,4,2026-11-13,Burger,5226.68,12,62720.16,Kaduna,Delivery,Google
+138,Quinn Nelson,the pizza Was cooked perfectly. The staff were professional. Five stars from me,4,2026-03-03,Pizza,7904.17,11,86945.87,Kaduna,pick_up,Facebook
+139,Jackie Lewis,the salad Was above average. The staff were courteous. I will tell my family about this place,5,2026-05-29,Salad,3006.8,6,18040.800000000003,Kano,Dine-in,Twitter
+140,Alice Johnson,the soup Was worth every naira. The staff were courteous. I would recommend this place to my friends,5,2026-02-15,Soup,2133.28,6,12799.68,Jos,Dine-in,Twitter
+141,Eva Martinez,the pizza Was above average. The staff were polite. Five stars from me,4,2026-04-03,Pizza,6800.14,6,40800.840000000004,Abuja,Delivery,Facebook
+142,Bob Smith,the burger The food was cold. The service was slow. I will not be coming back,2,2026-02-13,Burger,3727.12,1,3727.12,Benin City,Delivery,Google
+143,Grace Lee,the jollof rice Was hot and tasty. The waiter was attentive. I will tell my family about this place,5,2026-07-01,Jollof Rice,5717.31,12,68607.72,Jos,Dine-in,Facebook
+144,Karen Young,the salad Was hot and tasty. The service was prompt. I would recommend this place to my friends,5,2026-03-02,Salad,3577.21,9,32194.89,Jos,Delivery,Instagram
+145,Bob Smith,the sandwich The food was not worth the price. The staff were unhelpful. One star from me,2,2026-11-26,Sandwich,2603.0,5,13015.0,Lagos,Delivery,Facebook
+146,Alice Johnson,the shawarma The food was undercooked. The service was unsatisfactory. I would not recommend this place to anyone,2,2026-07-03,Shawarma,4035.2,11,44387.2,Enugu,pick_up,Instagram
+147,Charlie Brown,the grilled fish Was above average. The service was excellent. I had a great experience,4,2026-01-15,Grilled fish,6444.78,6,38668.68,Kano,pick_up,Restaurant App
+148,Alice Johnson,the salad Was above average. The staff were friendly. I will definitely come back,5,2026-07-24,Salad,2687.61,13,34938.93,Kano,pick_up,Twitter
+149,Olivia Adams,the sandwich Exceeded my expectations. The service was prompt. I will tell my family about this place,5,2026-04-09,Sandwich,1874.98,6,11249.880000000001,Port Harcourt,Delivery,Restaurant App
+150,Liam King,the pizza was okay but could be improved. the service was average. It was an accepetable experience,3,2025-12-22,Pizza,7874.92,1,7874.92,Jos,pick_up,Twitter
+151,Alice Johnson,the burger The food was not up to my expectations. The staff were rude. I will tell my friends to avoid this place,2,2026-10-22,Burger,5278.9,6,31673.399999999998,Enugu,Dine-in,Google
+152,Olivia Adams,the shawarma Was hot and tasty. The service was excellent. I would recommend this place to my friends,5,2026-03-06,Shawarma,3746.04,14,52444.56,Kaduna,Dine-in,Instagram
+153,Bob Smith,the salad Was fresh. The staff were friendly. I will definitely come back,5,2026-03-07,Salad,2192.51,6,13155.060000000001,Owerri,pick_up,Google
+154,Bob Smith,the burger Was hot and tasty. The staff were polite. Five stars from me,4,2026-06-23,Burger,5467.11,4,21868.44,Kano,Dine-in,Google
+155,Alice Johnson,the soup was okay but could be improved. the service was average. It was an accepetable experience,3,2026-01-11,Soup,3311.98,11,36431.78,Benin City,Dine-in,TripAdvisor
+156,Bob Smith,the jollof rice Was amazing. The service was excellent. Five stars from me,5,2026-09-29,Jollof Rice,4270.76,1,4270.76,Kaduna,Delivery,TripAdvisor
+157,Rachel Carter,the jollof rice Was above average. The staff were polite. I will be returning soon,4,2026-08-15,Jollof Rice,5059.98,4,20239.92,Abuja,Delivery,Restaurant App
+158,Alice Johnson,the jollof rice The food was cold. The service was unsatisfactory. I will be leaving a negative review,2,2026-07-30,Jollof Rice,5303.98,6,31823.879999999997,Enugu,Delivery,Facebook
+159,Tina Perez,the salad Was excellent. The staff were professional. I would recommend this place to my friends,4,2026-03-17,Salad,2609.45,1,2609.45,Owerri,Dine-in,Restaurant App
+160,Ian Harris,the burger Was hot and tasty. The staff were professional. I will be returning soon,4,2026-05-24,Burger,4658.04,10,46580.4,Port Harcourt,pick_up,Restaurant App
+161,Jackie Lewis,the burger Was cold and bland. The waiter was attentive. I will be returning soon,5,2026-09-12,Burger,4133.78,9,37204.02,Port Harcourt,Dine-in,Google
+162,Alice Johnson,the soup Was hot and tasty. The staff were polite. I will be returning soon,4,2026-05-05,Soup,3569.58,3,10708.74,Jos,pick_up,Twitter
+163,Jackie Lewis,the shawarma Was cold and bland. The staff were professional. Five stars from me,5,2026-11-19,Shawarma,2554.79,4,10219.16,Abuja,pick_up,Facebook
+164,David Wilson,the salad Was cooked perfectly. The staff were helpful. Five stars from me,5,2026-11-23,Salad,3921.48,13,50979.24,Ibadan,Delivery,Twitter
+165,Bob Smith,the sandwich Was cooked perfectly. The service was excellent. I will be returning soon,4,2026-05-29,Sandwich,2081.17,9,18730.53,Port Harcourt,Delivery,TripAdvisor
+166,Mia Scott,the pizza The food was undercooked. The staff were rude. I will be leaving a negative review,2,2026-10-11,Pizza,4938.06,13,64194.780000000006,Owerri,Delivery,TripAdvisor
+167,Hannah White,the burger Was excellent. The staff were courteous. I will tell my family about this place,4,2025-12-28,Burger,3826.04,2,7652.08,Enugu,Delivery,Instagram
+168,Samuel Mitchell,the sandwich Was hot and tasty. Customer service was excellent. Five stars from me,4,2026-06-19,Sandwich,2617.68,3,7853.039999999999,Enugu,Delivery,Google
+169,Karen Young,the salad Was cooked perfectly. Customer service was excellent. I will tell my family about this place,5,2026-03-25,Salad,3811.15,4,15244.6,Port Harcourt,pick_up,Google
+170,Alice Johnson,the sandwich Was excellent. The service was excellent. Five stars from me,5,2026-09-09,Sandwich,2053.75,2,4107.5,Benin City,Dine-in,Instagram
+171,David Wilson,the sandwich was okay but could be improved. the service was average. It was an accepetable experience,3,2026-08-09,Sandwich,2953.73,5,14768.65,Kano,Dine-in,Instagram
+172,Bob Smith,the salad The food was bland. The staff were rude. I will be leaving a negative review,1,2026-12-12,Salad,2412.02,14,33768.28,Benin City,Dine-in,Facebook
+173,David Wilson,the pasta Was cold and bland. The staff were friendly. I will tell my family about this place,5,2026-10-02,Pasta,4702.53,7,32917.71,Kaduna,pick_up,Twitter
+174,Olivia Adams,the sandwich Was worth every naira. Customer service was excellent. I had a great experience,5,2026-06-22,Sandwich,3187.6,11,35063.6,Lagos,Delivery,Facebook
+175,Jackie Lewis,the salad was okay but could be improved. the service was average. It was an accepetable experience,3,2026-11-17,Salad,2497.54,6,14985.24,Owerri,Dine-in,Restaurant App
+176,Olivia Adams,the pizza The food was not worth the price. The staff were unprofessional. I will tell my friends to avoid this place,2,2026-06-06,Pizza,5336.37,12,64036.44,Port Harcourt,Dine-in,Restaurant App
+177,Paul Baker,the pasta Was worth every naira. The service was prompt. I will be returning soon,5,2026-09-04,Pasta,3561.15,1,3561.15,Kano,Dine-in,Facebook
+178,Eva Martinez,the soup The food was not up to my expectations. The staff were unhelpful. I would not recommend this place to anyone,2,2026-01-30,Soup,3037.3,8,24298.4,Benin City,Dine-in,Facebook
+179,David Wilson,the burger Was amazing. The service was excellent. Five stars from me,4,2026-05-14,Burger,5269.83,3,15809.49,Jos,Delivery,Facebook
+180,Alice Johnson,the sandwich Was worth every naira. The staff were polite. I would recommend this place to my friends,4,2026-12-06,Sandwich,2461.95,2,4923.9,Jos,Dine-in,Google
+181,Charlie Brown,the soup was okay but could be improved. the service was average. It was an accepetable experience,3,2026-08-26,Soup,3303.62,1,3303.62,Lagos,Delivery,Instagram
+182,Tina Perez,the burger Was excellent. The staff were friendly. Five stars from me,4,2026-05-11,Burger,4408.82,12,52905.84,Lagos,Dine-in,Twitter
+183,Rachel Carter,the shawarma The food was undercooked. The waiter was inattentive. I will not be coming back,2,2026-02-01,Shawarma,3547.73,11,39025.03,Port Harcourt,Dine-in,TripAdvisor
+184,Mia Scott,the sandwich Exceeded my expectations. The staff were professional. I will be returning soon,5,2026-01-10,Sandwich,1826.56,10,18265.6,Kano,pick_up,Instagram
+185,Alice Johnson,the soup Was hot and tasty. The waiter was attentive. I will definitely come back,5,2026-01-13,Soup,3169.37,6,19016.22,Abuja,pick_up,Facebook
+186,Bob Smith,the soup Was above average. Customer service was excellent. I will be returning soon,4,2026-07-30,Soup,2006.35,7,14044.449999999999,Port Harcourt,Delivery,TripAdvisor
+187,Rachel Carter,the jollof rice Was cooked perfectly. The service was excellent. Five stars from me,5,2026-06-19,Jollof Rice,3993.78,1,3993.78,Jos,pick_up,Facebook
+188,Bob Smith,the jollof rice Was fresh. The staff were courteous. I will tell my family about this place,4,2026-05-23,Jollof Rice,5734.88,15,86023.2,Lagos,Dine-in,Facebook
+189,Liam King,the jollof rice Was excellent. Customer service was excellent. I would recommend this place to my friends,4,2026-08-06,Jollof Rice,5342.04,9,48078.36,Abuja,Delivery,Facebook
+190,Paul Baker,the burger Was amazing. The service was excellent. I will definitely come back,4,2026-05-24,Burger,4374.27,15,65614.05,Benin City,Delivery,Twitter
+191,Bob Smith,the grilled fish Was cooked perfectly. The staff were professional. I will tell my family about this place,5,2026-06-06,Grilled fish,5725.27,1,5725.27,Lagos,Dine-in,Instagram
+192,Samuel Mitchell,the jollof rice Was hot and tasty. Customer service was excellent. I had a great experience,5,2026-03-19,Jollof Rice,4703.19,2,9406.38,Lagos,Dine-in,Instagram
+193,Alice Johnson,the soup Was amazing. The staff were polite. I would recommend this place to my friends,5,2026-10-09,Soup,2295.69,10,22956.9,Abuja,Delivery,Restaurant App
+194,Bob Smith,the sandwich was okay but could be improved. the service was average. It was an accepetable experience,3,2025-12-22,Sandwich,2032.25,9,18290.25,Kaduna,pick_up,Restaurant App
+195,Frank Thomas,the jollof rice Was cold and bland. Customer service was excellent. I will be returning soon,4,2026-08-27,Jollof Rice,4151.02,10,41510.200000000004,Jos,pick_up,Google
+196,Bob Smith,the burger Was cooked perfectly. The staff were polite. I would recommend this place to my friends,4,2026-02-20,Burger,3510.36,5,17551.8,Benin City,Dine-in,Google
+197,Charlie Brown,the jollof rice was okay but could be improved. the service was average. It was an accepetable experience,3,2026-03-23,Jollof Rice,4328.11,13,56265.42999999999,Benin City,Dine-in,Restaurant App
+198,Charlie Brown,the burger The food was not worth the price. The service was unsatisfactory. One star from me,2,2026-03-05,Burger,4458.76,6,26752.56,Owerri,pick_up,Restaurant App
+199,David Wilson,the shawarma Was fresh. The staff were helpful. Five stars from me,4,2026-06-11,Shawarma,2608.6,12,31303.199999999997,Enugu,Dine-in,Twitter
+200,Alice Johnson,the shawarma Exceeded my expectations. The service was prompt. I had a great experience,4,2026-09-21,Shawarma,3905.31,12,46863.72,Kano,Delivery,Restaurant App
+201,Olivia Adams,the soup Was excellent. The staff were courteous. I had a great experience,4,2026-06-11,Soup,3523.57,8,28188.56,Port Harcourt,Delivery,Restaurant App
+202,Karen Young,the grilled fish Was fresh. The staff were friendly. I will be returning soon,5,2026-03-13,Grilled fish,7153.63,14,100150.82,Owerri,Dine-in,TripAdvisor
+203,Eva Martinez,the pasta Was worth every naira. The staff were courteous. I would recommend this place to my friends,4,2026-05-04,Pasta,3609.45,14,50532.299999999996,Enugu,Delivery,Instagram
+204,Charlie Brown,the sandwich Was cooked perfectly. The staff were polite. I will be returning soon,5,2026-04-17,Sandwich,3266.56,11,35932.159999999996,Ibadan,Delivery,Google
+205,Eva Martinez,the pizza The food was bland. The service was slow. I had a terrible experience,2,2026-01-08,Pizza,4807.12,6,28842.72,Benin City,pick_up,Restaurant App
+206,Grace Lee,the sandwich Was hot and tasty. The staff were friendly. I would recommend this place to my friends,5,2026-05-15,Sandwich,2282.81,3,6848.43,Owerri,Delivery,TripAdvisor
+207,Noah Green,the pasta Was excellent. The staff were courteous. I had a great experience,5,2026-02-17,Pasta,3132.09,3,9396.27,Kano,pick_up,Google
+208,Frank Thomas,the burger Exceeded my expectations. Customer service was excellent. I would recommend this place to my friends,4,2026-05-10,Burger,3931.86,3,11795.58,Abuja,Delivery,Facebook
+209,Rachel Carter,the jollof rice Exceeded my expectations. The staff were friendly. I will tell my family about this place,4,2026-01-18,Jollof Rice,4345.12,13,56486.56,Enugu,Dine-in,Google
+210,Paul Baker,the pizza Was cold and bland. The staff were friendly. Five stars from me,4,2026-07-04,Pizza,4421.26,11,48633.86,Jos,pick_up,Instagram
+211,Charlie Brown,the sandwich The food was undercooked. The staff were unprofessional. I will tell my friends to avoid this place,1,2025-12-25,Sandwich,1725.94,9,15533.460000000001,Abuja,Dine-in,Google
+212,Hannah White,the sandwich Was fresh. The service was excellent. I would recommend this place to my friends,5,2026-09-29,Sandwich,2191.78,14,30684.920000000002,Jos,pick_up,Instagram
+213,Noah Green,the grilled fish Was hot and tasty. Customer service was excellent. I will tell my family about this place,5,2026-02-28,Grilled fish,5907.46,8,47259.68,Abuja,Delivery,Instagram
+214,Bob Smith,the burger Was cold and bland. The service was prompt. I will definitely come back,4,2026-09-03,Burger,4137.12,15,62056.799999999996,Port Harcourt,Delivery,TripAdvisor
+215,Mia Scott,the pizza The food was not worth the price. The staff were rude. I had a terrible experience,2,2026-02-08,Pizza,5685.86,5,28429.3,Benin City,Delivery,Facebook
+216,Bob Smith,the shawarma Exceeded my expectations. The service was prompt. I will be returning soon,5,2026-04-21,Shawarma,2948.39,13,38329.07,Benin City,pick_up,Google
+217,Charlie Brown,the grilled fish Was fresh. The staff were helpful. Five stars from me,5,2026-05-13,Grilled fish,7407.8,15,111117.0,Abuja,Dine-in,Google
+218,Quinn Nelson,the salad Was worth every naira. The staff were helpful. Five stars from me,5,2026-01-29,Salad,3722.04,13,48386.52,Enugu,Delivery,Twitter
+219,Tina Perez,the chicken Was cold and bland. The staff were polite. I will be returning soon,5,2026-02-07,Chicken,4295.18,3,12885.54,Kaduna,Dine-in,Facebook
+220,Mia Scott,the burger Was fresh. The staff were helpful. Five stars from me,4,2026-09-08,Burger,4133.59,13,53736.67,Owerri,Dine-in,Google
+221,Charlie Brown,the jollof rice Was cold and bland. The staff were professional. Five stars from me,5,2026-11-26,Jollof Rice,4316.22,2,8632.44,Benin City,Delivery,Google
+222,Eva Martinez,the salad Was hot and tasty. The service was excellent. I will tell my family about this place,5,2026-07-27,Salad,3612.57,14,50575.98,Jos,Delivery,Google
+223,Alice Johnson,the grilled fish Was fresh. The waiter was attentive. I will tell my family about this place,5,2026-10-27,Grilled fish,6258.07,13,81354.91,Port Harcourt,Delivery,Instagram
+224,Grace Lee,the sandwich was okay but could be improved. the service was average. It was an accepetable experience,3,2026-11-21,Sandwich,2516.86,4,10067.44,Owerri,Dine-in,TripAdvisor
+225,Alice Johnson,the grilled fish Was cold and bland. The staff were polite. I will tell my family about this place,5,2026-05-14,Grilled fish,6175.36,13,80279.68,Lagos,Delivery,Facebook
+226,Alice Johnson,the sandwich was okay but could be improved. the service was average. It was an accepetable experience,3,2026-10-04,Sandwich,2735.32,15,41029.8,Jos,pick_up,Restaurant App
+227,Liam King,the salad The food was bland. The staff were unprofessional. I would not recommend this place to anyone,1,2026-04-03,Salad,2304.28,12,27651.36,Abuja,Dine-in,Google
+228,Samuel Mitchell,the pizza Was hot and tasty. The waiter was attentive. I will definitely come back,4,2026-08-31,Pizza,5105.68,4,20422.72,Abuja,Delivery,Google
+229,Quinn Nelson,the pizza Was cold and bland. The staff were helpful. I will be returning soon,5,2026-12-12,Pizza,4100.64,9,36905.76,Owerri,Delivery,Google
+230,David Wilson,the grilled fish Was amazing. The waiter was attentive. I would recommend this place to my friends,5,2026-06-01,Grilled fish,5671.86,8,45374.88,Abuja,pick_up,Facebook
+231,Alice Johnson,the soup Was worth every naira. The staff were helpful. I had a great experience,5,2026-06-13,Soup,2576.94,5,12884.7,Ibadan,Dine-in,TripAdvisor
+232,Charlie Brown,the soup Was excellent. The service was prompt. I had a great experience,5,2026-03-11,Soup,2508.36,11,27591.960000000003,Kano,Delivery,Facebook
+233,Alice Johnson,the chicken Exceeded my expectations. The service was prompt. I will be returning soon,4,2026-04-22,Chicken,4964.9,14,69508.59999999999,Lagos,Dine-in,Restaurant App
+234,Charlie Brown,the chicken Was worth every naira. The staff were professional. I will definitely come back,5,2026-08-26,Chicken,4320.6,14,60488.40000000001,Jos,Delivery,Restaurant App
+235,Samuel Mitchell,the chicken Was amazing. The service was prompt. I will tell my family about this place,5,2025-12-30,Chicken,5285.66,12,63427.92,Kano,pick_up,Instagram
+236,Olivia Adams,the grilled fish Exceeded my expectations. Customer service was excellent. I will tell my family about this place,4,2026-05-19,Grilled fish,5642.86,4,22571.44,Ibadan,pick_up,TripAdvisor
+237,Alice Johnson,the jollof rice Was fresh. Customer service was excellent. I would recommend this place to my friends,4,2026-07-24,Jollof Rice,3942.59,10,39425.9,Kaduna,Delivery,Facebook
+238,Liam King,the shawarma was okay but could be improved. the service was average. It was an accepetable experience,3,2026-08-01,Shawarma,3138.09,10,31380.9,Benin City,Dine-in,Instagram
+239,David Wilson,the sandwich was okay but could be improved. the service was average. It was an accepetable experience,3,2026-06-20,Sandwich,2752.89,5,13764.449999999999,Jos,Delivery,Twitter
+240,Eva Martinez,the salad Was fresh. The staff were polite. I will be returning soon,5,2026-10-29,Salad,2674.61,12,32095.32,Ibadan,Dine-in,Twitter
+241,Bob Smith,the chicken Was amazing. The staff were helpful. I will tell my family about this place,4,2026-10-07,Chicken,6259.41,3,18778.23,Kano,pick_up,Facebook
+242,Alice Johnson,the shawarma The food was not up to my expectations. Customer service was poor. I will be leaving a negative review,2,2026-12-20,Shawarma,3569.53,12,42834.36,Enugu,Dine-in,Restaurant App
+243,Samuel Mitchell,the pasta was okay but could be improved. the service was average. It was an accepetable experience,3,2026-04-26,Pasta,5334.5,3,16003.5,Port Harcourt,Dine-in,Twitter
+244,Samuel Mitchell,the shawarma Was cold and bland. The staff were helpful. I will be returning soon,5,2026-07-20,Shawarma,2577.59,8,20620.72,Jos,pick_up,Twitter
+245,Eva Martinez,the pasta Was fresh. The staff were polite. I will be returning soon,4,2026-03-19,Pasta,5394.33,4,21577.32,Kaduna,Dine-in,Google
+246,Bob Smith,the salad Was fresh. The waiter was attentive. I will be returning soon,5,2026-11-29,Salad,3560.56,15,53408.4,Kano,pick_up,Twitter
+247,Alice Johnson,the grilled fish Was worth every naira. The service was excellent. I will be returning soon,5,2026-09-10,Grilled fish,7243.64,5,36218.200000000004,Kaduna,pick_up,TripAdvisor
+248,Charlie Brown,the salad Was fresh. The staff were courteous. Five stars from me,5,2025-12-31,Salad,2951.26,6,17707.56,Enugu,pick_up,TripAdvisor
+249,Eva Martinez,the soup Was excellent. The staff were polite. I will tell my family about this place,4,2026-03-06,Soup,2603.15,10,26031.5,Port Harcourt,pick_up,Restaurant App
+250,Eva Martinez,the burger Was fresh. The staff were polite. I had a great experience,5,2026-05-01,Burger,4718.59,12,56623.08,Benin City,Delivery,Restaurant App
+251,Bob Smith,the pasta Was fresh. The staff were courteous. I would recommend this place to my friends,5,2026-10-09,Pasta,4071.35,3,12214.05,Jos,Dine-in,Instagram
+252,Alice Johnson,the salad The food was not fresh. The waiter was inattentive. I will tell my friends to avoid this place,1,2026-03-21,Salad,3564.65,14,49905.1,Kaduna,Dine-in,Twitter
+253,Ian Harris,the salad Was cooked perfectly. The service was prompt. I will tell my family about this place,4,2026-02-04,Salad,2715.93,9,24443.37,Owerri,Dine-in,Google
+254,David Wilson,the pasta Was worth every naira. The service was prompt. I would recommend this place to my friends,4,2026-09-24,Pasta,5549.26,15,83238.90000000001,Port Harcourt,Dine-in,Twitter
+255,Bob Smith,the soup Was hot and tasty. The staff were professional. I will be returning soon,5,2026-09-16,Soup,2635.14,2,5270.28,Owerri,Dine-in,Instagram
+256,Grace Lee,the pasta Was cooked perfectly. The service was excellent. Five stars from me,5,2026-08-30,Pasta,3934.31,10,39343.1,Kaduna,pick_up,Twitter
+257,Bob Smith,the pasta Exceeded my expectations. The staff were courteous. I will definitely come back,5,2026-06-08,Pasta,3385.7,4,13542.8,Owerri,Delivery,Google
+258,Alice Johnson,the shawarma Was cold and bland. The staff were polite. I had a great experience,5,2026-08-26,Shawarma,3668.65,6,22011.9,Benin City,Dine-in,Facebook
+259,Samuel Mitchell,the grilled fish Was hot and tasty. The staff were courteous. I had a great experience,5,2026-08-22,Grilled fish,5588.04,8,44704.32,Owerri,Dine-in,TripAdvisor
+260,Noah Green,the pasta Was hot and tasty. Customer service was excellent. Five stars from me,5,2026-09-12,Pasta,5667.64,7,39673.48,Owerri,Dine-in,Facebook
+261,David Wilson,the soup was okay but could be improved. the service was average. It was an accepetable experience,3,2026-04-30,Soup,2964.71,2,5929.42,Ibadan,pick_up,Google
+262,Bob Smith,the soup Was amazing. The staff were helpful. I will be returning soon,5,2026-02-02,Soup,2751.43,12,33017.159999999996,Owerri,pick_up,TripAdvisor
+263,Quinn Nelson,the grilled fish Was above average. The staff were friendly. I had a great experience,5,2026-10-23,Grilled fish,5796.47,3,17389.41,Enugu,Delivery,Facebook
+264,Bob Smith,the burger Was amazing. The service was excellent. I would recommend this place to my friends,4,2026-02-04,Burger,4397.9,14,61570.59999999999,Abuja,Dine-in,Instagram
+265,Bob Smith,the jollof rice Was cold and bland. The service was excellent. Five stars from me,5,2026-03-31,Jollof Rice,5575.78,11,61333.579999999994,Ibadan,Delivery,TripAdvisor
+266,Charlie Brown,the salad Exceeded my expectations. The staff were professional. I will be returning soon,5,2025-12-23,Salad,2834.87,4,11339.48,Owerri,pick_up,Instagram
+267,Alice Johnson,the pasta Was fresh. The staff were helpful. I will tell my family about this place,4,2026-12-14,Pasta,5973.66,13,77657.58,Enugu,Dine-in,Facebook
+268,Alice Johnson,the sandwich Was fresh. The waiter was attentive. I will definitely come back,5,2026-09-28,Sandwich,1732.73,15,25990.95,Jos,Dine-in,Facebook
+269,Charlie Brown,the shawarma The food was not fresh. The staff were unprofessional. I will not be coming back,1,2026-02-28,Shawarma,4315.72,11,47472.920000000006,Owerri,Delivery,Google
+270,Bob Smith,the soup Was above average. The staff were courteous. I will tell my family about this place,4,2026-09-16,Soup,3293.88,3,9881.64,Kaduna,Dine-in,Restaurant App
+271,Olivia Adams,the jollof rice The food was bland. The service was slow. I had a terrible experience,2,2026-11-09,Jollof Rice,5888.65,11,64775.149999999994,Kano,Delivery,TripAdvisor
+272,Samuel Mitchell,the shawarma Was above average. The service was excellent. I will be returning soon,5,2026-12-07,Shawarma,3340.02,9,30060.18,Enugu,Delivery,Instagram
+273,Bob Smith,the chicken Was above average. The staff were friendly. I will tell my family about this place,5,2026-02-15,Chicken,4253.11,4,17012.44,Port Harcourt,pick_up,Google
+274,Grace Lee,the burger Exceeded my expectations. The staff were helpful. I will definitely come back,5,2026-06-13,Burger,4668.07,15,70021.04999999999,Owerri,Dine-in,Facebook
+275,Eva Martinez,the pizza The food was overcooked. The staff were rude. I would not recommend this place to anyone,1,2026-03-11,Pizza,5658.51,8,45268.08,Kaduna,Dine-in,Google
+276,Rachel Carter,the soup Was fresh. The service was prompt. I will be returning soon,5,2026-02-13,Soup,3835.5,10,38355.0,Lagos,Dine-in,Instagram
+277,David Wilson,the pizza The food was not up to my expectations. The service was slow. I will tell my friends to avoid this place,2,2026-06-09,Pizza,5777.16,7,40440.119999999995,Owerri,Dine-in,Google
+278,Charlie Brown,the sandwich Was excellent. The staff were courteous. I had a great experience,4,2026-05-17,Sandwich,1690.91,10,16909.100000000002,Ibadan,pick_up,Facebook
+279,Karen Young,the grilled fish Was fresh. Customer service was excellent. I will definitely come back,5,2026-07-11,Grilled fish,5216.08,10,52160.8,Lagos,pick_up,Facebook
+280,David Wilson,the chicken Was fresh. The staff were friendly. I had a great experience,4,2026-10-08,Chicken,5109.49,12,61313.88,Kano,Delivery,Restaurant App
+281,David Wilson,the chicken The food was disappointing. The service was unsatisfactory. I had a terrible experience,2,2026-04-20,Chicken,6910.37,9,62193.33,Lagos,pick_up,Twitter
+282,Alice Johnson,the pizza was okay but could be improved. the service was average. It was an accepetable experience,3,2026-06-13,Pizza,6255.97,6,37535.82,Ibadan,pick_up,Instagram
+283,Grace Lee,the pizza Was fresh. The staff were friendly. I had a great experience,5,2026-02-21,Pizza,6245.0,5,31225.0,Jos,Delivery,Google
+284,Mia Scott,the grilled fish Was worth every naira. The service was excellent. I will definitely come back,5,2026-07-28,Grilled fish,7812.28,6,46873.68,Kaduna,pick_up,Instagram
+285,Bob Smith,the pasta Exceeded my expectations. The service was excellent. I will be returning soon,4,2026-04-14,Pasta,5682.21,4,22728.84,Jos,pick_up,Google
+286,Bob Smith,the sandwich The food was not fresh. The staff were discourteous. I will tell my friends to avoid this place,1,2026-12-18,Sandwich,1745.39,7,12217.730000000001,Kaduna,Dine-in,Twitter
+287,Bob Smith,the pizza Was amazing. The staff were friendly. I would recommend this place to my friends,5,2026-03-02,Pizza,5028.06,8,40224.48,Benin City,pick_up,TripAdvisor
+288,Grace Lee,the grilled fish Exceeded my expectations. The staff were friendly. I will definitely come back,5,2026-05-07,Grilled fish,6976.82,15,104652.29999999999,Abuja,Dine-in,Google
+289,Alice Johnson,the burger Was cold and bland. The staff were polite. I will tell my family about this place,4,2026-01-24,Burger,3735.35,15,56030.25,Ibadan,Delivery,Restaurant App
+290,Quinn Nelson,the jollof rice Was excellent. Customer service was excellent. I had a great experience,5,2026-04-14,Jollof Rice,6020.0,14,84280.0,Kaduna,pick_up,Restaurant App
+291,Paul Baker,the grilled fish Was above average. The service was excellent. I had a great experience,4,2026-01-11,Grilled fish,5106.62,5,25533.1,Lagos,Delivery,Instagram
+292,Paul Baker,the burger Was fresh. The staff were helpful. I would recommend this place to my friends,4,2026-01-06,Burger,3745.84,7,26220.88,Port Harcourt,pick_up,Google
+293,Alice Johnson,the chicken Was fresh. The service was prompt. I will be returning soon,4,2026-05-07,Chicken,6045.98,15,90689.7,Abuja,Delivery,TripAdvisor
+294,David Wilson,the burger was okay but could be improved. the service was average. It was an accepetable experience,3,2026-06-04,Burger,3698.54,9,33286.86,Ibadan,Delivery,Google
+295,David Wilson,the sandwich Was hot and tasty. The service was prompt. I will tell my family about this place,5,2026-12-16,Sandwich,2421.65,5,12108.25,Kano,Dine-in,Twitter
+296,Alice Johnson,the pasta Was fresh. The service was prompt. Five stars from me,5,2026-09-29,Pasta,5453.06,12,65436.72,Jos,Delivery,Instagram
+297,David Wilson,the chicken was okay but could be improved. the service was average. It was an accepetable experience,3,2026-04-25,Chicken,5357.53,6,32145.18,Kaduna,Delivery,Google
+298,Eva Martinez,the sandwich The food was overcooked. The waiter was inattentive. I had a terrible experience,2,2026-08-03,Sandwich,2065.54,10,20655.4,Port Harcourt,pick_up,Restaurant App
+299,Alice Johnson,the burger Was above average. Customer service was excellent. I will be returning soon,5,2026-10-17,Burger,4127.5,10,41275.0,Kano,Delivery,Facebook
+300,Olivia Adams,the pizza was okay but could be improved. the service was average. It was an accepetable experience,3,2026-11-28,Pizza,4341.02,9,39069.18000000001,Kano,Dine-in,Restaurant App
+301,Bob Smith,the shawarma Was above average. The staff were professional. I would recommend this place to my friends,4,2026-03-06,Shawarma,4339.49,3,13018.47,Enugu,Delivery,Twitter
+302,David Wilson,the shawarma Was fresh. Customer service was excellent. Five stars from me,5,2026-09-15,Shawarma,3164.78,6,18988.68,Benin City,Delivery,TripAdvisor
+303,Charlie Brown,the jollof rice The food was undercooked. The staff were unhelpful. I would not recommend this place to anyone,2,2026-11-09,Jollof Rice,4944.15,8,39553.2,Lagos,pick_up,TripAdvisor
+304,Hannah White,the chicken The food was disappointing. The staff were rude. I had a terrible experience,2,2026-04-14,Chicken,5519.08,8,44152.64,Port Harcourt,Delivery,Twitter
+305,Olivia Adams,the shawarma Was worth every naira. The service was excellent. Five stars from me,4,2026-06-27,Shawarma,3324.43,6,19946.579999999998,Lagos,pick_up,TripAdvisor
+306,Ian Harris,the soup Was amazing. The staff were helpful. I had a great experience,5,2026-01-20,Soup,3328.16,1,3328.16,Lagos,pick_up,Instagram
+307,Noah Green,the salad Was hot and tasty. The staff were professional. I will definitely come back,5,2026-05-22,Salad,3624.85,9,32623.649999999998,Lagos,Dine-in,Restaurant App
+308,Mia Scott,the salad Was cold and bland. The staff were courteous. I would recommend this place to my friends,5,2026-05-17,Salad,2606.17,3,7818.51,Kano,Delivery,Twitter
+309,Bob Smith,the jollof rice Was fresh. The waiter was attentive. I will definitely come back,4,2026-09-03,Jollof Rice,4828.62,15,72429.3,Kaduna,pick_up,Restaurant App
+310,Alice Johnson,the chicken The food was not up to my expectations. Customer service was poor. I will tell my friends to avoid this place,2,2026-08-06,Chicken,6876.45,10,68764.5,Kano,Dine-in,TripAdvisor
+311,Bob Smith,the pasta Was cooked perfectly. Customer service was excellent. I had a great experience,4,2026-06-19,Pasta,4221.55,8,33772.4,Benin City,Delivery,Facebook
+312,Frank Thomas,the pasta Was above average. The waiter was attentive. Five stars from me,5,2026-02-12,Pasta,4609.02,10,46090.200000000004,Kaduna,Dine-in,Instagram
+313,Alice Johnson,the sandwich Was worth every naira. The staff were courteous. I will tell my family about this place,4,2026-03-29,Sandwich,3119.37,1,3119.37,Benin City,pick_up,Facebook
+314,David Wilson,the soup Was cold and bland. The staff were friendly. I will be returning soon,5,2026-07-25,Soup,2147.41,15,32211.149999999998,Benin City,pick_up,Google
+315,Alice Johnson,the salad was okay but could be improved. the service was average. It was an accepetable experience,3,2026-10-18,Salad,3069.74,5,15348.699999999999,Port Harcourt,Dine-in,Restaurant App
+316,David Wilson,the salad was okay but could be improved. the service was average. It was an accepetable experience,3,2026-08-28,Salad,3920.62,8,31364.96,Enugu,pick_up,Instagram
+317,Mia Scott,the burger The food was cold. The staff were unprofessional. I will be leaving a negative review,2,2026-10-29,Burger,4186.22,5,20931.100000000002,Port Harcourt,Dine-in,Google
+318,Charlie Brown,the chicken Was cooked perfectly. The staff were polite. Five stars from me,5,2026-06-15,Chicken,5652.61,7,39568.27,Owerri,Delivery,Facebook
+319,David Wilson,the sandwich Was above average. The service was prompt. I will tell my family about this place,4,2026-05-14,Sandwich,3148.29,6,18889.739999999998,Port Harcourt,pick_up,Twitter
+320,Frank Thomas,the pizza The food was disappointing. The service was slow. I would not recommend this place to anyone,2,2026-03-25,Pizza,6391.55,9,57523.950000000004,Kaduna,Dine-in,Facebook
+321,Bob Smith,the jollof rice Was cold and bland. The staff were helpful. I had a great experience,4,2026-08-05,Jollof Rice,4584.06,6,27504.36,Port Harcourt,Dine-in,TripAdvisor
+322,Eva Martinez,the burger The food was cold. The staff were unprofessional. I had a terrible experience,2,2026-09-27,Burger,5313.09,7,37191.630000000005,Enugu,Delivery,Instagram
+323,Bob Smith,the shawarma Was above average. Customer service was excellent. I will be returning soon,5,2026-03-27,Shawarma,2507.9,8,20063.2,Ibadan,Dine-in,Restaurant App
+324,Ian Harris,the salad Was amazing. The staff were polite. I will tell my family about this place,5,2026-01-04,Salad,2683.84,6,16103.04,Abuja,Dine-in,Google
+325,Rachel Carter,the chicken Was cooked perfectly. The staff were helpful. Five stars from me,4,2026-01-12,Chicken,6513.97,8,52111.76,Benin City,Delivery,Facebook
+326,Olivia Adams,the burger Was fresh. The staff were helpful. I will tell my family about this place,4,2026-03-29,Burger,4717.67,7,33023.69,Kaduna,Delivery,Facebook
+327,Alice Johnson,the sandwich Was worth every naira. The service was prompt. I will be returning soon,5,2026-03-07,Sandwich,1795.14,5,8975.7,Port Harcourt,Delivery,Facebook
+328,Paul Baker,the sandwich Exceeded my expectations. The staff were friendly. I will tell my family about this place,5,2026-12-21,Sandwich,2233.53,4,8934.12,Ibadan,pick_up,Google
+329,Jackie Lewis,the jollof rice was okay but could be improved. the service was average. It was an accepetable experience,3,2026-01-27,Jollof Rice,5802.95,2,11605.9,Enugu,Dine-in,Facebook
+330,Liam King,the jollof rice Was cooked perfectly. The staff were polite. Five stars from me,5,2026-05-22,Jollof Rice,6378.79,14,89303.06,Port Harcourt,Delivery,Facebook
+331,Eva Martinez,the jollof rice Exceeded my expectations. The staff were polite. I would recommend this place to my friends,5,2026-08-07,Jollof Rice,4641.65,15,69624.75,Enugu,Delivery,Restaurant App
+332,David Wilson,the pizza Was hot and tasty. The staff were friendly. I would recommend this place to my friends,5,2026-09-17,Pizza,5857.2,6,35143.2,Port Harcourt,Dine-in,Facebook
+333,Mia Scott,the soup Was hot and tasty. The staff were helpful. Five stars from me,5,2026-08-01,Soup,3509.3,13,45620.9,Enugu,Dine-in,Restaurant App
+334,Samuel Mitchell,the grilled fish Was fresh. The service was excellent. Five stars from me,5,2026-08-29,Grilled fish,7212.71,6,43276.26,Jos,Delivery,Twitter
+335,Alice Johnson,the pizza Was fresh. The staff were courteous. I will tell my family about this place,5,2026-04-04,Pizza,4105.87,4,16423.48,Lagos,Dine-in,Google
+336,Charlie Brown,the burger Was fresh. The staff were professional. I will tell my family about this place,4,2026-11-27,Burger,3639.19,10,36391.9,Ibadan,Dine-in,Restaurant App
+337,Quinn Nelson,the pizza was okay but could be improved. the service was average. It was an accepetable experience,3,2026-09-23,Pizza,6336.78,7,44357.46,Benin City,pick_up,Instagram
+338,David Wilson,the shawarma The food was not up to my expectations. Customer service was poor. I will tell my friends to avoid this place,2,2026-06-28,Shawarma,3991.41,14,55879.74,Lagos,pick_up,Instagram
+339,Quinn Nelson,the shawarma The food was bland. The staff were rude. I would not recommend this place to anyone,2,2026-09-27,Shawarma,3816.08,5,19080.4,Jos,Delivery,Instagram
+340,David Wilson,the soup The food was not worth the price. The service was slow. I will tell my friends to avoid this place,1,2026-12-14,Soup,3207.83,6,19246.98,Enugu,pick_up,Twitter
+341,David Wilson,the grilled fish Was hot and tasty. The staff were helpful. I will tell my family about this place,5,2026-08-14,Grilled fish,5575.18,9,50176.62,Benin City,Delivery,Google
+342,Alice Johnson,the sandwich Was above average. The staff were polite. I will be returning soon,5,2026-04-26,Sandwich,2555.82,4,10223.28,Benin City,pick_up,Google
+343,Bob Smith,the pizza Was hot and tasty. The staff were helpful. I had a great experience,5,2026-10-30,Pizza,6586.18,9,59275.62,Jos,pick_up,TripAdvisor
+344,Alice Johnson,the soup Exceeded my expectations. The staff were polite. I had a great experience,4,2026-07-03,Soup,3940.39,7,27582.73,Ibadan,Delivery,Restaurant App
+345,Ian Harris,the shawarma was okay but could be improved. the service was average. It was an accepetable experience,3,2026-03-23,Shawarma,4205.16,3,12615.48,Ibadan,pick_up,Twitter
+346,Liam King,the chicken Was fresh. The staff were courteous. Five stars from me,5,2026-08-25,Chicken,6309.73,7,44168.11,Enugu,Dine-in,Facebook
+347,Olivia Adams,the soup Was cooked perfectly. The waiter was attentive. I will definitely come back,4,2026-06-12,Soup,3574.88,10,35748.8,Kaduna,pick_up,Instagram
+348,Rachel Carter,the burger Was fresh. The staff were helpful. I will definitely come back,5,2026-05-31,Burger,4111.69,1,4111.69,Benin City,Delivery,TripAdvisor
+349,Bob Smith,the shawarma Exceeded my expectations. The service was prompt. I will be returning soon,4,2026-12-13,Shawarma,2573.22,3,7719.66,Abuja,Dine-in,Restaurant App
+350,Bob Smith,the chicken Was fresh. The service was excellent. Five stars from me,5,2026-09-06,Chicken,5808.5,7,40659.5,Jos,pick_up,Google
+351,David Wilson,the jollof rice Exceeded my expectations. The service was prompt. I had a great experience,5,2026-01-19,Jollof Rice,6128.08,13,79665.04,Kano,Delivery,Facebook
+352,Alice Johnson,the burger Was cooked perfectly. The service was excellent. I would recommend this place to my friends,4,2026-11-21,Burger,4473.05,10,44730.5,Benin City,Dine-in,Facebook
+353,Olivia Adams,the jollof rice Was above average. The service was excellent. I had a great experience,4,2026-11-05,Jollof Rice,3573.29,14,50026.06,Jos,Delivery,Restaurant App
+354,Ian Harris,the grilled fish was okay but could be improved. the service was average. It was an accepetable experience,3,2026-09-21,Grilled fish,5454.0,10,54540.0,Benin City,pick_up,Google
+355,Frank Thomas,the soup Was above average. The staff were courteous. I will be returning soon,5,2026-06-08,Soup,3981.12,6,23886.72,Jos,Dine-in,Instagram
+356,David Wilson,the pasta Was excellent. The staff were polite. Five stars from me,4,2026-05-04,Pasta,5555.22,9,49996.98,Kano,pick_up,Instagram
+357,Bob Smith,the burger Was fresh. The staff were polite. I will tell my family about this place,5,2026-10-21,Burger,5199.12,3,15597.36,Benin City,pick_up,TripAdvisor
+358,Bob Smith,the soup Was cold and bland. The waiter was attentive. I will definitely come back,4,2026-04-14,Soup,2147.11,9,19323.99,Kaduna,Dine-in,Facebook
+359,Charlie Brown,the chicken Was cooked perfectly. The staff were helpful. I had a great experience,5,2026-10-06,Chicken,4466.47,14,62530.58,Jos,Dine-in,Google
+360,Olivia Adams,the sandwich Was above average. Customer service was excellent. I will be returning soon,4,2026-01-28,Sandwich,1881.74,5,9408.7,Port Harcourt,pick_up,Instagram
+361,Eva Martinez,the chicken Was hot and tasty. The staff were polite. Five stars from me,4,2026-06-21,Chicken,5095.33,15,76429.95,Jos,Dine-in,TripAdvisor
+362,Mia Scott,the pasta Was amazing. The staff were courteous. Five stars from me,5,2026-08-17,Pasta,4684.91,9,42164.19,Lagos,pick_up,Instagram
+363,Bob Smith,the soup Was amazing. The staff were courteous. I had a great experience,4,2026-07-24,Soup,3305.18,2,6610.36,Lagos,pick_up,Restaurant App
+364,David Wilson,the salad Was cooked perfectly. The staff were professional. Five stars from me,5,2026-02-24,Salad,2641.32,2,5282.64,Kaduna,Delivery,Google
+365,Tina Perez,the shawarma Was excellent. The staff were courteous. Five stars from me,4,2026-11-13,Shawarma,3848.2,12,46178.399999999994,Port Harcourt,Delivery,TripAdvisor
+366,David Wilson,the jollof rice was okay but could be improved. the service was average. It was an accepetable experience,3,2026-11-24,Jollof Rice,6109.67,14,85535.38,Kano,Delivery,Facebook
+367,Jackie Lewis,the salad Was above average. The waiter was attentive. Five stars from me,5,2026-02-24,Salad,3006.41,6,18038.46,Enugu,pick_up,Instagram
+368,Paul Baker,the jollof rice was okay but could be improved. the service was average. It was an accepetable experience,3,2026-11-10,Jollof Rice,4514.22,10,45142.200000000004,Benin City,pick_up,Facebook
+369,Charlie Brown,the pasta Was above average. The staff were courteous. Five stars from me,4,2026-04-07,Pasta,3381.15,13,43954.950000000004,Ibadan,Dine-in,Instagram
+370,David Wilson,the sandwich Was worth every naira. The staff were courteous. I will tell my family about this place,4,2026-04-06,Sandwich,1958.64,6,11751.84,Kano,pick_up,Twitter
+371,Samuel Mitchell,the soup Was cold and bland. The staff were courteous. I would recommend this place to my friends,4,2026-03-29,Soup,2719.38,6,16316.28,Jos,Delivery,TripAdvisor
+372,Bob Smith,the jollof rice Was excellent. Customer service was excellent. Five stars from me,4,2026-01-17,Jollof Rice,5968.74,11,65656.14,Lagos,Delivery,Twitter
+373,Bob Smith,the grilled fish Exceeded my expectations. Customer service was excellent. I would recommend this place to my friends,5,2026-06-11,Grilled fish,7871.63,5,39358.15,Benin City,Dine-in,TripAdvisor
+374,Bob Smith,the grilled fish Was hot and tasty. Customer service was excellent. Five stars from me,5,2026-11-27,Grilled fish,7773.27,2,15546.54,Port Harcourt,Dine-in,Instagram
+375,Alice Johnson,the grilled fish The food was not worth the price. The staff were unhelpful. I had a terrible experience,2,2026-11-14,Grilled fish,6355.53,4,25422.12,Kaduna,Dine-in,Twitter
+376,Karen Young,the chicken The food was not worth the price. The staff were unhelpful. I will tell my friends to avoid this place,2,2026-01-12,Chicken,5751.09,7,40257.630000000005,Kano,pick_up,Google
+377,Bob Smith,the grilled fish Was hot and tasty. The waiter was attentive. I had a great experience,5,2025-12-25,Grilled fish,5323.43,9,47910.87,Lagos,pick_up,TripAdvisor
+378,Jackie Lewis,the salad Was excellent. The staff were friendly. I will definitely come back,5,2026-12-06,Salad,3494.71,4,13978.84,Jos,Dine-in,TripAdvisor
+379,Mia Scott,the burger Was cold and bland. The staff were helpful. I will definitely come back,5,2026-01-01,Burger,4251.19,11,46763.09,Benin City,Dine-in,Restaurant App
+380,Ian Harris,the chicken Was worth every naira. The service was excellent. I will be returning soon,5,2026-06-22,Chicken,4226.44,2,8452.88,Port Harcourt,pick_up,Restaurant App
+381,Charlie Brown,the soup Was above average. The staff were courteous. I will definitely come back,5,2025-12-31,Soup,3791.49,5,18957.449999999997,Kaduna,Delivery,Twitter
+382,Hannah White,the pasta Was fresh. Customer service was excellent. I will definitely come back,4,2026-12-15,Pasta,3932.33,7,27526.309999999998,Port Harcourt,Dine-in,Facebook
+383,Eva Martinez,the pizza Was cold and bland. The service was excellent. Five stars from me,4,2026-11-09,Pizza,7349.64,2,14699.28,Port Harcourt,pick_up,Instagram
+384,Karen Young,the salad Was cooked perfectly. The staff were friendly. I had a great experience,5,2026-04-04,Salad,3243.13,11,35674.43,Ibadan,Delivery,Restaurant App
+385,Alice Johnson,the shawarma Was above average. The service was prompt. I would recommend this place to my friends,5,2026-02-20,Shawarma,3599.84,12,43198.08,Jos,Dine-in,Twitter
+386,Samuel Mitchell,the soup Was excellent. The staff were polite. I will be returning soon,4,2026-08-26,Soup,3513.06,5,17565.3,Kano,Delivery,Restaurant App
+387,Charlie Brown,the chicken Exceeded my expectations. The staff were professional. I had a great experience,5,2026-07-29,Chicken,5390.52,5,26952.600000000002,Ibadan,Dine-in,Facebook
+388,Eva Martinez,the salad The food was disappointing. The staff were unhelpful. I will not be coming back,2,2026-01-01,Salad,3581.72,8,28653.76,Port Harcourt,Dine-in,Facebook
+389,Charlie Brown,the jollof rice Was above average. The staff were polite. Five stars from me,4,2026-12-04,Jollof Rice,5337.61,7,37363.27,Jos,Delivery,Restaurant App
+390,Charlie Brown,the jollof rice Was worth every naira. The staff were friendly. I had a great experience,4,2026-04-15,Jollof Rice,4046.54,13,52605.02,Kaduna,Dine-in,Restaurant App
+391,Alice Johnson,the chicken was okay but could be improved. the service was average. It was an accepetable experience,3,2026-09-08,Chicken,4970.64,2,9941.28,Enugu,Delivery,Restaurant App
+392,Alice Johnson,the burger Was cooked perfectly. The staff were friendly. I will definitely come back,4,2026-05-22,Burger,5233.19,6,31399.14,Benin City,Delivery,Google
+393,Grace Lee,the soup Exceeded my expectations. The waiter was attentive. Five stars from me,4,2026-04-23,Soup,3959.87,14,55438.18,Owerri,Delivery,Instagram
+394,Frank Thomas,the grilled fish Was worth every naira. The service was excellent. I will be returning soon,5,2026-03-26,Grilled fish,7123.08,5,35615.4,Ibadan,Dine-in,Instagram
+395,Charlie Brown,the grilled fish Was excellent. The staff were professional. I will definitely come back,5,2026-08-23,Grilled fish,5447.11,14,76259.54,Abuja,Delivery,Google
+396,Charlie Brown,the jollof rice Was hot and tasty. The staff were helpful. Five stars from me,5,2026-07-26,Jollof Rice,5847.42,1,5847.42,Benin City,pick_up,TripAdvisor
+397,Alice Johnson,the shawarma Was hot and tasty. Customer service was excellent. I would recommend this place to my friends,5,2026-01-21,Shawarma,2533.74,7,17736.18,Abuja,Delivery,Restaurant App
+398,Charlie Brown,the sandwich was okay but could be improved. the service was average. It was an accepetable experience,3,2026-09-30,Sandwich,2521.69,12,30260.28,Abuja,Delivery,Twitter
+399,Jackie Lewis,the jollof rice Exceeded my expectations. The staff were professional. I had a great experience,4,2026-08-05,Jollof Rice,5155.6,7,36089.200000000004,Enugu,Delivery,Instagram
+400,David Wilson,the jollof rice Was worth every naira. The service was excellent. I had a great experience,5,2026-05-10,Jollof Rice,6473.39,3,19420.170000000002,Benin City,Dine-in,Facebook
+401,Hannah White,the pizza Was worth every naira. The service was prompt. I would recommend this place to my friends,5,2026-02-24,Pizza,5679.43,10,56794.3,Enugu,Delivery,Twitter
+402,Noah Green,the chicken Was hot and tasty. The staff were polite. I had a great experience,5,2026-06-06,Chicken,5835.69,9,52521.21,Benin City,Dine-in,Restaurant App
+403,Bob Smith,the grilled fish was okay but could be improved. the service was average. It was an accepetable experience,3,2026-10-23,Grilled fish,6682.21,8,53457.68,Lagos,pick_up,Facebook
+404,Charlie Brown,the soup Was hot and tasty. The service was prompt. Five stars from me,5,2026-11-02,Soup,2926.35,12,35116.2,Owerri,Dine-in,Restaurant App
+405,David Wilson,the chicken The food was cold. The staff were rude. One star from me,2,2026-09-30,Chicken,6202.25,4,24809.0,Jos,Dine-in,Facebook
+406,Alice Johnson,the pizza The food was disappointing. The waiter was inattentive. I would not recommend this place to anyone,2,2025-12-29,Pizza,7123.69,10,71236.9,Jos,Dine-in,Twitter
+407,Alice Johnson,the pasta Was excellent. The staff were friendly. I had a great experience,5,2026-03-02,Pasta,3044.93,12,36539.159999999996,Port Harcourt,Delivery,Google
+408,Bob Smith,the pizza Was cooked perfectly. The staff were friendly. Five stars from me,5,2026-12-09,Pizza,4781.58,15,71723.7,Enugu,Delivery,Facebook
+409,Olivia Adams,the sandwich Exceeded my expectations. The staff were helpful. Five stars from me,4,2026-07-24,Sandwich,1865.24,7,13056.68,Benin City,Delivery,TripAdvisor
+410,David Wilson,the salad Was cold and bland. The staff were courteous. I will tell my family about this place,5,2026-10-14,Salad,2339.53,12,28074.36,Abuja,Dine-in,TripAdvisor
+411,Rachel Carter,the sandwich Exceeded my expectations. The waiter was attentive. I would recommend this place to my friends,5,2026-01-18,Sandwich,2901.23,9,26111.07,Ibadan,Dine-in,Twitter
+412,Noah Green,the soup Was worth every naira. Customer service was excellent. I had a great experience,4,2026-11-19,Soup,3737.43,2,7474.86,Owerri,pick_up,Google
+413,David Wilson,the chicken The food was disappointing. The service was unsatisfactory. I had a terrible experience,1,2026-07-13,Chicken,5603.16,9,50428.44,Owerri,Delivery,Restaurant App
+414,Bob Smith,the jollof rice The food was bland. The service was slow. One star from me,2,2026-07-27,Jollof Rice,3688.39,14,51637.46,Port Harcourt,pick_up,Google
+415,Tina Perez,the jollof rice The food was overcooked. The staff were unhelpful. I will tell my friends to avoid this place,1,2026-05-25,Jollof Rice,4675.16,5,23375.8,Kaduna,Delivery,Google
+416,Quinn Nelson,the salad was okay but could be improved. the service was average. It was an accepetable experience,3,2026-10-28,Salad,3621.4,12,43456.8,Kano,Dine-in,Instagram
+417,Alice Johnson,the salad Was hot and tasty. The staff were professional. I had a great experience,5,2026-01-30,Salad,2965.94,6,17795.64,Kano,Delivery,Twitter
+418,Alice Johnson,the soup was okay but could be improved. the service was average. It was an accepetable experience,3,2026-07-11,Soup,2425.21,14,33952.94,Ibadan,Delivery,Instagram
+419,Alice Johnson,the jollof rice The food was cold. The staff were discourteous. I will be leaving a negative review,2,2026-05-05,Jollof Rice,3717.95,12,44615.399999999994,Kaduna,pick_up,Facebook
+420,Quinn Nelson,the jollof rice The food was not up to my expectations. The service was unsatisfactory. One star from me,2,2026-09-28,Jollof Rice,5725.09,12,68701.08,Kaduna,pick_up,Google
+421,Mia Scott,the chicken Was amazing. The waiter was attentive. I will definitely come back,4,2026-03-31,Chicken,6771.97,9,60947.73,Kaduna,Delivery,TripAdvisor
+422,Jackie Lewis,the grilled fish The food was bland. Customer service was poor. I will tell my friends to avoid this place,2,2026-05-26,Grilled fish,5822.61,3,17467.829999999998,Port Harcourt,Dine-in,Twitter
+423,Bob Smith,the jollof rice Was amazing. The staff were helpful. Five stars from me,5,2026-03-08,Jollof Rice,4736.06,11,52096.66,Benin City,pick_up,Google
+424,Alice Johnson,the soup Was worth every naira. Customer service was excellent. I will tell my family about this place,5,2026-05-26,Soup,2669.28,14,37369.920000000006,Lagos,Delivery,Facebook
+425,Noah Green,the chicken Was hot and tasty. Customer service was excellent. I will be returning soon,5,2026-06-03,Chicken,4017.76,1,4017.76,Enugu,Delivery,Restaurant App
+426,Alice Johnson,the pizza was okay but could be improved. the service was average. It was an accepetable experience,3,2026-12-14,Pizza,7059.84,7,49418.880000000005,Owerri,Delivery,Instagram
+427,Charlie Brown,the soup Was amazing. The service was prompt. I will tell my family about this place,4,2026-03-07,Soup,3241.91,13,42144.83,Owerri,Delivery,Restaurant App
+428,David Wilson,the chicken Was excellent. The service was prompt. I will be returning soon,5,2026-06-04,Chicken,4183.52,7,29284.640000000003,Benin City,pick_up,Twitter
+429,Ian Harris,the jollof rice Was cooked perfectly. Customer service was excellent. I will tell my family about this place,4,2026-05-15,Jollof Rice,5412.43,8,43299.44,Enugu,pick_up,Instagram
+430,Ian Harris,the pasta Was worth every naira. The service was excellent. I would recommend this place to my friends,4,2026-01-25,Pasta,5998.76,2,11997.52,Jos,pick_up,Facebook
+431,Rachel Carter,the salad Was cooked perfectly. The staff were friendly. I had a great experience,5,2026-06-15,Salad,2589.53,12,31074.36,Abuja,Dine-in,TripAdvisor
+432,Charlie Brown,the pizza Was worth every naira. The staff were helpful. I will definitely come back,5,2026-09-12,Pizza,5791.98,11,63711.78,Kaduna,Delivery,Twitter
+433,Rachel Carter,the jollof rice Was worth every naira. The staff were professional. I will be returning soon,5,2026-09-12,Jollof Rice,5257.96,5,26289.8,Port Harcourt,pick_up,Google
+434,Samuel Mitchell,the salad The food was cold. Customer service was poor. I will tell my friends to avoid this place,1,2026-08-01,Salad,2918.4,8,23347.2,Enugu,Delivery,Twitter
+435,Mia Scott,the burger Was fresh. The staff were professional. I had a great experience,5,2026-11-05,Burger,5099.48,9,45895.31999999999,Jos,Dine-in,Facebook
+436,Mia Scott,the pizza Was hot and tasty. The staff were professional. Five stars from me,5,2026-08-01,Pizza,4649.4,1,4649.4,Ibadan,pick_up,Instagram
+437,Liam King,the burger Was excellent. The staff were friendly. I will definitely come back,4,2026-02-27,Burger,5293.63,14,74110.82,Owerri,Dine-in,Instagram
+438,Mia Scott,the pizza Was hot and tasty. The staff were friendly. I will definitely come back,4,2026-08-17,Pizza,7340.54,8,58724.32,Kaduna,Dine-in,Twitter
+439,David Wilson,the jollof rice was okay but could be improved. the service was average. It was an accepetable experience,3,2026-03-14,Jollof Rice,5611.21,3,16833.63,Enugu,Delivery,TripAdvisor
+440,Frank Thomas,the pasta Was excellent. The service was prompt. I will be returning soon,5,2026-06-16,Pasta,5821.89,5,29109.45,Enugu,pick_up,Facebook
+441,Samuel Mitchell,the jollof rice Was hot and tasty. Customer service was excellent. Five stars from me,5,2026-08-10,Jollof Rice,3880.49,2,7760.98,Port Harcourt,Delivery,Restaurant App
+442,David Wilson,the shawarma Was hot and tasty. The waiter was attentive. I would recommend this place to my friends,5,2026-03-19,Shawarma,2532.29,5,12661.45,Kano,Delivery,Restaurant App
+443,David Wilson,the pasta Was amazing. Customer service was excellent. I would recommend this place to my friends,5,2026-09-03,Pasta,3723.57,11,40959.270000000004,Jos,Dine-in,Instagram
+444,Hannah White,the burger Was cooked perfectly. The service was prompt. I would recommend this place to my friends,5,2026-11-15,Burger,5414.17,7,37899.19,Port Harcourt,pick_up,TripAdvisor
+445,Charlie Brown,the shawarma Was amazing. The staff were polite. I will definitely come back,5,2026-12-16,Shawarma,3779.04,7,26453.28,Ibadan,Delivery,Twitter
+446,Charlie Brown,the pizza was okay but could be improved. the service was average. It was an accepetable experience,3,2026-02-16,Pizza,5659.8,6,33958.8,Owerri,Delivery,Restaurant App
+447,Liam King,the sandwich Was hot and tasty. The staff were helpful. I will be returning soon,5,2026-05-08,Sandwich,2033.03,3,6099.09,Ibadan,pick_up,Restaurant App
+448,Charlie Brown,the chicken The food was not up to my expectations. The service was unsatisfactory. I will tell my friends to avoid this place,2,2026-03-16,Chicken,6343.46,13,82464.98,Kaduna,pick_up,Google
+449,Eva Martinez,the shawarma Was cooked perfectly. The staff were friendly. I will be returning soon,4,2026-01-22,Shawarma,3351.04,8,26808.32,Benin City,pick_up,TripAdvisor
+450,Mia Scott,the soup Was fresh. The service was excellent. I had a great experience,4,2026-12-11,Soup,3640.35,5,18201.75,Kaduna,Dine-in,Facebook
+451,Bob Smith,the sandwich The food was not fresh. The waiter was inattentive. I will be leaving a negative review,2,2026-08-07,Sandwich,2781.66,10,27816.6,Kano,Delivery,Twitter
+452,Samuel Mitchell,the grilled fish Was hot and tasty. The waiter was attentive. Five stars from me,4,2026-07-25,Grilled fish,6039.0,1,6039.0,Lagos,Dine-in,Instagram
+453,Ian Harris,the salad Exceeded my expectations. The staff were friendly. I will tell my family about this place,4,2026-03-28,Salad,2234.03,5,11170.150000000001,Enugu,Dine-in,Instagram
+454,Olivia Adams,the grilled fish The food was not fresh. The staff were unhelpful. I will be leaving a negative review,2,2026-07-02,Grilled fish,7777.38,11,85551.18000000001,Jos,Dine-in,Twitter
+455,Eva Martinez,the pizza Was cooked perfectly. The waiter was attentive. I will tell my family about this place,5,2026-05-20,Pizza,4718.17,8,37745.36,Benin City,Dine-in,TripAdvisor
+456,Ian Harris,the salad Was cooked perfectly. The staff were polite. I will tell my family about this place,5,2026-03-05,Salad,3905.48,14,54676.72,Kano,Dine-in,Facebook
+457,Charlie Brown,the pizza Exceeded my expectations. The staff were professional. I will be returning soon,5,2026-08-31,Pizza,4961.23,5,24806.149999999998,Benin City,pick_up,Facebook
+458,Bob Smith,the sandwich Was amazing. The service was excellent. Five stars from me,4,2026-08-19,Sandwich,2836.62,6,17019.72,Ibadan,pick_up,TripAdvisor
+459,Bob Smith,the shawarma Was fresh. The service was excellent. I will definitely come back,4,2026-10-16,Shawarma,3171.79,11,34889.69,Kano,Dine-in,Restaurant App
+460,Eva Martinez,the sandwich Was amazing. The staff were courteous. Five stars from me,5,2026-07-05,Sandwich,3246.89,1,3246.89,Kaduna,Delivery,Restaurant App
+461,Eva Martinez,the sandwich Was above average. The staff were friendly. I would recommend this place to my friends,4,2026-05-17,Sandwich,2556.38,9,23007.420000000002,Jos,Dine-in,Twitter
+462,Samuel Mitchell,the pasta Was excellent. The staff were friendly. I will definitely come back,4,2026-09-03,Pasta,4221.95,2,8443.9,Kaduna,Dine-in,Facebook
+463,David Wilson,the pizza Was cold and bland. The staff were polite. I will be returning soon,4,2026-07-24,Pizza,4884.85,11,53733.350000000006,Owerri,pick_up,Twitter
+464,Paul Baker,the jollof rice Exceeded my expectations. The staff were courteous. I would recommend this place to my friends,4,2026-05-30,Jollof Rice,4906.73,2,9813.46,Enugu,pick_up,Google
+465,David Wilson,the sandwich Was cooked perfectly. The waiter was attentive. I will definitely come back,5,2026-11-11,Sandwich,2426.84,5,12134.2,Ibadan,Delivery,Twitter
+466,Mia Scott,the burger was okay but could be improved. the service was average. It was an accepetable experience,3,2026-02-01,Burger,5351.1,14,74915.40000000001,Enugu,Delivery,TripAdvisor
+467,Alice Johnson,the pizza Was cooked perfectly. The staff were professional. Five stars from me,5,2026-07-09,Pizza,6326.3,15,94894.5,Abuja,Delivery,Instagram
+468,Alice Johnson,the pizza The food was cold. The service was slow. One star from me,2,2026-07-22,Pizza,7087.5,6,42525.0,Owerri,Delivery,Restaurant App
+469,Charlie Brown,the jollof rice Was fresh. The staff were polite. Five stars from me,5,2026-10-16,Jollof Rice,5780.35,8,46242.8,Enugu,Dine-in,Facebook
+470,Grace Lee,the soup Was hot and tasty. The staff were professional. I will definitely come back,4,2026-11-16,Soup,2118.87,8,16950.96,Lagos,Delivery,Twitter
+471,Eva Martinez,the soup The food was undercooked. The service was unsatisfactory. I will be leaving a negative review,2,2026-01-25,Soup,2796.1,13,36349.299999999996,Owerri,pick_up,Twitter
+472,Alice Johnson,the chicken Was cooked perfectly. The service was prompt. Five stars from me,4,2026-03-30,Chicken,5061.59,12,60739.08,Lagos,pick_up,Twitter
+473,Jackie Lewis,the burger The food was not up to my expectations. The staff were unprofessional. One star from me,2,2026-03-25,Burger,4038.84,3,12116.52,Lagos,pick_up,TripAdvisor
+474,Quinn Nelson,the soup Was amazing. Customer service was excellent. I had a great experience,5,2026-06-16,Soup,3952.77,10,39527.7,Jos,pick_up,Twitter
+475,Hannah White,the jollof rice The food was overcooked. The service was slow. One star from me,1,2026-03-07,Jollof Rice,4555.06,4,18220.24,Lagos,Delivery,Facebook
+476,Ian Harris,the jollof rice The food was undercooked. The staff were unprofessional. I would not recommend this place to anyone,1,2026-07-15,Jollof Rice,3949.65,9,35546.85,Enugu,pick_up,Instagram
+477,Olivia Adams,the burger The food was disappointing. Customer service was poor. I will be leaving a negative review,1,2026-09-28,Burger,5118.65,2,10237.3,Jos,pick_up,Restaurant App
+478,Frank Thomas,the jollof rice The food was not fresh. The staff were rude. I would not recommend this place to anyone,2,2026-12-21,Jollof Rice,5513.26,14,77185.64,Jos,Dine-in,Facebook
+479,Bob Smith,the chicken Was hot and tasty. The waiter was attentive. I would recommend this place to my friends,4,2026-05-06,Chicken,4810.46,11,52915.06,Enugu,Delivery,TripAdvisor
+480,Charlie Brown,the sandwich was okay but could be improved. the service was average. It was an accepetable experience,3,2026-11-25,Sandwich,3432.97,4,13731.88,Kaduna,pick_up,Restaurant App
+481,Charlie Brown,the soup Was fresh. The service was prompt. Five stars from me,4,2026-08-20,Soup,3826.93,1,3826.93,Enugu,Dine-in,TripAdvisor
+482,Charlie Brown,the salad The food was not worth the price. The staff were unprofessional. I would not recommend this place to anyone,1,2026-05-05,Salad,2455.85,5,12279.25,Abuja,pick_up,Restaurant App
+483,David Wilson,the pasta The food was disappointing. The staff were discourteous. One star from me,2,2026-06-18,Pasta,4011.58,10,40115.8,Enugu,pick_up,Restaurant App
+484,Charlie Brown,the burger Was cold and bland. The staff were polite. Five stars from me,4,2026-10-15,Burger,4500.0,12,54000.0,Ibadan,pick_up,Restaurant App
+485,Bob Smith,the pasta The food was overcooked. The staff were discourteous. I would not recommend this place to anyone,2,2026-10-31,Pasta,5782.28,9,52040.52,Ibadan,Delivery,Restaurant App
+486,Bob Smith,the sandwich Was amazing. The staff were helpful. Five stars from me,5,2026-06-07,Sandwich,2947.25,1,2947.25,Ibadan,Dine-in,Facebook
+487,Charlie Brown,the soup Was cold and bland. The staff were helpful. I will definitely come back,5,2026-09-26,Soup,2725.21,1,2725.21,Benin City,Delivery,TripAdvisor
+488,Olivia Adams,the jollof rice Was worth every naira. The staff were friendly. I will definitely come back,4,2026-11-09,Jollof Rice,4895.89,14,68542.46,Port Harcourt,Delivery,TripAdvisor
+489,Alice Johnson,the salad Was worth every naira. The staff were polite. I had a great experience,4,2026-08-13,Salad,2783.73,9,25053.57,Owerri,pick_up,Twitter
+490,Quinn Nelson,the pasta Was hot and tasty. The service was prompt. I would recommend this place to my friends,5,2026-09-04,Pasta,5251.31,11,57764.41,Jos,Delivery,Instagram
+491,David Wilson,the salad Was above average. The staff were friendly. I will definitely come back,4,2026-09-16,Salad,2319.28,3,6957.84,Benin City,Dine-in,Restaurant App
+492,Bob Smith,the salad Was cooked perfectly. The staff were friendly. Five stars from me,4,2026-01-25,Salad,2265.69,1,2265.69,Jos,Dine-in,Restaurant App
+493,Liam King,the chicken was okay but could be improved. the service was average. It was an accepetable experience,3,2026-05-12,Chicken,6897.37,4,27589.48,Benin City,Dine-in,Google
+494,Alice Johnson,the grilled fish Was amazing. The waiter was attentive. I will definitely come back,4,2026-03-24,Grilled fish,5580.25,14,78123.5,Enugu,Delivery,Twitter
+495,David Wilson,the jollof rice Was fresh. The staff were friendly. I will be returning soon,5,2026-10-28,Jollof Rice,5113.07,1,5113.07,Ibadan,pick_up,Instagram
+496,Alice Johnson,the pasta The food was cold. The service was unsatisfactory. I will be leaving a negative review,1,2026-03-26,Pasta,3139.43,14,43952.02,Ibadan,pick_up,Facebook
+497,Paul Baker,the jollof rice was okay but could be improved. the service was average. It was an accepetable experience,3,2026-05-12,Jollof Rice,6319.18,8,50553.44,Lagos,pick_up,Facebook
+498,Bob Smith,the burger Was excellent. Customer service was excellent. Five stars from me,4,2026-02-20,Burger,4425.93,2,8851.86,Abuja,pick_up,Instagram
+499,David Wilson,the pasta Was cooked perfectly. The staff were courteous. I will definitely come back,5,2026-04-17,Pasta,3078.68,15,46180.2,Benin City,Delivery,Twitter
+500,Alice Johnson,the pasta Was above average. Customer service was excellent. I will tell my family about this place,5,2026-01-31,Pasta,3042.65,8,24341.2,Benin City,Dine-in,Restaurant App
+501,Grace Lee,the soup Was excellent. The staff were friendly. I will be returning soon,5,2026-03-17,Soup,3330.61,13,43297.93,Benin City,Dine-in,TripAdvisor
+502,Eva Martinez,the grilled fish The food was undercooked. The service was unsatisfactory. I had a terrible experience,2,2026-05-09,Grilled fish,5849.03,10,58490.299999999996,Kaduna,pick_up,Restaurant App
+503,Mia Scott,the salad was okay but could be improved. the service was average. It was an accepetable experience,3,2026-07-25,Salad,3639.81,3,10919.43,Port Harcourt,Delivery,Restaurant App
+504,Frank Thomas,the soup was okay but could be improved. the service was average. It was an accepetable experience,3,2026-07-02,Soup,2576.68,9,23190.12,Benin City,Dine-in,Facebook
+505,Rachel Carter,the sandwich Was worth every naira. The staff were polite. I had a great experience,4,2025-12-24,Sandwich,3253.69,14,45551.66,Kano,Delivery,Restaurant App
+506,Charlie Brown,the burger Was cold and bland. The service was excellent. I will tell my family about this place,5,2026-08-03,Burger,3678.4,1,3678.4,Jos,Dine-in,Restaurant App
+507,Karen Young,the soup Was above average. The staff were helpful. Five stars from me,5,2026-12-01,Soup,3035.18,10,30351.8,Abuja,Dine-in,Google
+508,Jackie Lewis,the soup Was cooked perfectly. The staff were helpful. I had a great experience,4,2026-01-24,Soup,3956.98,9,35612.82,Owerri,pick_up,Twitter
+509,David Wilson,the jollof rice Was amazing. The staff were helpful. I will tell my family about this place,4,2026-11-23,Jollof Rice,5742.57,14,80395.98,Kaduna,Delivery,Restaurant App
+510,Paul Baker,the pasta Was worth every naira. The staff were friendly. I will tell my family about this place,4,2026-08-08,Pasta,3481.95,6,20891.699999999997,Lagos,pick_up,Twitter
+511,Bob Smith,the chicken The food was cold. The service was slow. I will not be coming back,2,2026-08-07,Chicken,5706.86,4,22827.44,Abuja,pick_up,Twitter
+512,Hannah White,the sandwich Was cooked perfectly. The staff were polite. I will be returning soon,5,2026-10-27,Sandwich,2512.18,2,5024.36,Jos,Dine-in,Google
+513,Bob Smith,the jollof rice Was amazing. The staff were friendly. I would recommend this place to my friends,5,2026-10-04,Jollof Rice,6052.17,1,6052.17,Kaduna,Dine-in,Twitter
+514,Charlie Brown,the soup Was excellent. The service was prompt. Five stars from me,5,2026-12-17,Soup,2349.07,14,32886.98,Kano,pick_up,Twitter
+515,Bob Smith,the pizza The food was overcooked. The staff were rude. One star from me,2,2026-05-27,Pizza,6015.73,9,54141.56999999999,Jos,Dine-in,Google
+516,Alice Johnson,the sandwich Was cold and bland. The service was prompt. I would recommend this place to my friends,4,2026-05-10,Sandwich,3236.05,14,45304.700000000004,Abuja,Dine-in,Instagram
+517,Bob Smith,the shawarma Was hot and tasty. The staff were courteous. I will tell my family about this place,4,2026-08-05,Shawarma,3501.35,14,49018.9,Kaduna,pick_up,Instagram
+518,David Wilson,the jollof rice Was cooked perfectly. The waiter was attentive. Five stars from me,4,2026-03-14,Jollof Rice,3992.73,7,27949.11,Kaduna,Delivery,Restaurant App
+519,Bob Smith,the jollof rice Was above average. The service was excellent. Five stars from me,5,2026-05-21,Jollof Rice,5320.03,9,47880.27,Owerri,Delivery,Restaurant App
+520,Charlie Brown,the shawarma Was excellent. The staff were friendly. I will tell my family about this place,4,2026-01-11,Shawarma,4250.49,7,29753.43,Jos,Dine-in,TripAdvisor
+521,Bob Smith,the pasta Exceeded my expectations. The staff were polite. Five stars from me,4,2026-07-02,Pasta,4205.49,2,8410.98,Enugu,Delivery,Restaurant App
+522,Alice Johnson,the burger Was amazing. The staff were professional. I had a great experience,4,2026-02-12,Burger,5477.75,8,43822.0,Owerri,pick_up,Instagram
+523,Jackie Lewis,the shawarma was okay but could be improved. the service was average. It was an accepetable experience,3,2026-11-20,Shawarma,3377.24,1,3377.24,Kano,Delivery,Instagram
+524,David Wilson,the soup Was fresh. The staff were courteous. I will tell my family about this place,5,2026-10-03,Soup,3063.41,2,6126.82,Benin City,Dine-in,Twitter
+525,Quinn Nelson,the pizza Exceeded my expectations. The waiter was attentive. I will be returning soon,4,2026-12-21,Pizza,5174.43,6,31046.58,Benin City,Delivery,Restaurant App
+526,Olivia Adams,the shawarma The food was not fresh. The service was slow. I had a terrible experience,1,2026-12-15,Shawarma,3569.63,9,32126.670000000002,Abuja,pick_up,Instagram
+527,Bob Smith,the salad Exceeded my expectations. Customer service was excellent. I will tell my family about this place,5,2026-02-13,Salad,2759.54,11,30354.94,Lagos,pick_up,Google
+528,Alice Johnson,the grilled fish was okay but could be improved. the service was average. It was an accepetable experience,3,2026-06-22,Grilled fish,6763.89,1,6763.89,Owerri,Dine-in,Restaurant App
+529,Liam King,the shawarma The food was undercooked. Customer service was poor. I will not be coming back,1,2026-06-11,Shawarma,3347.04,1,3347.04,Enugu,pick_up,TripAdvisor
+530,Grace Lee,the soup was okay but could be improved. the service was average. It was an accepetable experience,3,2026-03-13,Soup,2228.46,8,17827.68,Ibadan,Dine-in,Google
+531,David Wilson,the soup The food was undercooked. The waiter was inattentive. I had a terrible experience,1,2026-10-11,Soup,2851.97,6,17111.82,Enugu,pick_up,Google
+532,Karen Young,the sandwich Was hot and tasty. The staff were polite. Five stars from me,4,2026-12-19,Sandwich,2293.81,3,6881.43,Abuja,Dine-in,Google
+533,Samuel Mitchell,the salad Was fresh. The staff were helpful. I will be returning soon,4,2026-04-06,Salad,2936.5,10,29365.0,Ibadan,Delivery,Instagram
+534,Noah Green,the salad Was excellent. The staff were courteous. Five stars from me,4,2026-10-21,Salad,2961.83,3,8885.49,Enugu,pick_up,Restaurant App
+535,Alice Johnson,the salad Was cooked perfectly. The service was prompt. I will definitely come back,5,2026-06-06,Salad,2676.99,14,37477.86,Benin City,Delivery,Restaurant App
+536,Charlie Brown,the pasta Was cold and bland. The staff were polite. Five stars from me,5,2026-03-08,Pasta,4238.2,7,29667.399999999998,Lagos,Dine-in,Google
+537,David Wilson,the shawarma The food was not fresh. The waiter was inattentive. I will not be coming back,1,2026-02-01,Shawarma,3268.04,4,13072.16,Kaduna,pick_up,Instagram
+538,Alice Johnson,the sandwich Was fresh. The staff were helpful. I had a great experience,5,2026-08-15,Sandwich,2618.76,8,20950.08,Abuja,Dine-in,Restaurant App
+539,Alice Johnson,the shawarma Was cooked perfectly. The service was prompt. Five stars from me,5,2026-08-28,Shawarma,3807.05,8,30456.4,Jos,pick_up,Facebook
+540,David Wilson,the grilled fish Was fresh. The service was excellent. Five stars from me,5,2026-06-15,Grilled fish,7488.19,11,82370.09,Enugu,pick_up,TripAdvisor
+541,Bob Smith,the jollof rice Was amazing. The service was prompt. Five stars from me,4,2026-11-13,Jollof Rice,4848.47,7,33939.29,Benin City,pick_up,Twitter
+542,Olivia Adams,the sandwich Was worth every naira. The staff were courteous. Five stars from me,4,2026-09-09,Sandwich,2576.01,8,20608.08,Kano,pick_up,Instagram
+543,Hannah White,the soup Was fresh. The staff were polite. I will be returning soon,5,2026-11-20,Soup,2162.75,2,4325.5,Port Harcourt,Dine-in,TripAdvisor
+544,Eva Martinez,the burger The food was cold. The staff were rude. I will be leaving a negative review,1,2026-06-14,Burger,5040.18,14,70562.52,Jos,pick_up,Google
+545,Bob Smith,the pizza Was above average. The staff were professional. I will definitely come back,5,2026-03-21,Pizza,5393.52,2,10787.04,Kano,Delivery,Restaurant App
+546,Noah Green,the sandwich The food was undercooked. The staff were unprofessional. I would not recommend this place to anyone,2,2026-03-19,Sandwich,2357.12,13,30642.559999999998,Lagos,Dine-in,Instagram
+547,Noah Green,the salad The food was bland. Customer service was poor. I had a terrible experience,2,2026-07-22,Salad,3583.78,8,28670.24,Kano,Dine-in,Facebook
+548,Olivia Adams,the soup Was worth every naira. The staff were professional. Five stars from me,5,2026-08-07,Soup,3594.93,1,3594.93,Abuja,pick_up,Instagram
+549,Charlie Brown,the salad Exceeded my expectations. The service was excellent. I had a great experience,4,2026-11-11,Salad,2002.07,12,24024.84,Kano,Delivery,Instagram
+550,David Wilson,the burger Was cold and bland. The service was excellent. I will be returning soon,4,2026-06-12,Burger,5336.14,12,64033.68000000001,Lagos,pick_up,Facebook
+551,David Wilson,the soup Was worth every naira. Customer service was excellent. I will be returning soon,5,2025-12-23,Soup,2684.06,15,40260.9,Jos,pick_up,Facebook
+552,Bob Smith,the grilled fish Was cold and bland. The waiter was attentive. I will be returning soon,4,2026-02-04,Grilled fish,5593.6,14,78310.40000000001,Benin City,Dine-in,Google
+553,Tina Perez,the sandwich was okay but could be improved. the service was average. It was an accepetable experience,3,2026-03-30,Sandwich,2850.15,11,31351.65,Jos,Delivery,TripAdvisor
+554,Quinn Nelson,the jollof rice The food was not up to my expectations. The service was slow. I had a terrible experience,2,2026-08-24,Jollof Rice,5996.66,13,77956.58,Kaduna,Delivery,TripAdvisor
+555,Paul Baker,the burger The food was cold. The staff were unprofessional. I will not be coming back,2,2026-04-15,Burger,3999.87,3,11999.61,Enugu,Dine-in,Restaurant App
+556,Charlie Brown,the grilled fish Was cooked perfectly. The staff were professional. I would recommend this place to my friends,5,2026-10-01,Grilled fish,7958.37,5,39791.85,Kaduna,Dine-in,TripAdvisor
+557,Eva Martinez,the grilled fish Was fresh. The service was prompt. I will tell my family about this place,5,2026-09-17,Grilled fish,6430.75,13,83599.75,Ibadan,Dine-in,Twitter
+558,Bob Smith,the chicken Was cooked perfectly. The staff were helpful. I will definitely come back,4,2026-01-15,Chicken,4012.29,5,20061.45,Abuja,pick_up,Twitter
+559,David Wilson,the sandwich Was cooked perfectly. The staff were friendly. I will definitely come back,5,2026-12-17,Sandwich,2563.75,4,10255.0,Owerri,pick_up,Instagram
+560,Alice Johnson,the grilled fish Was hot and tasty. Customer service was excellent. I will tell my family about this place,4,2026-06-25,Grilled fish,7447.87,15,111718.05,Kaduna,Delivery,Instagram
+561,Hannah White,the chicken was okay but could be improved. the service was average. It was an accepetable experience,3,2026-01-17,Chicken,4328.03,8,34624.24,Enugu,Delivery,Google
+562,David Wilson,the salad The food was undercooked. The waiter was inattentive. I will not be coming back,2,2026-03-04,Salad,2980.39,3,8941.17,Jos,Dine-in,Instagram
+563,Mia Scott,the jollof rice Was cold and bland. The staff were professional. I had a great experience,4,2026-05-01,Jollof Rice,6089.09,5,30445.45,Port Harcourt,pick_up,TripAdvisor
+564,Hannah White,the shawarma Was cold and bland. The staff were helpful. I would recommend this place to my friends,5,2026-02-09,Shawarma,3569.99,3,10709.97,Ibadan,Delivery,Restaurant App
+565,Noah Green,the salad Was excellent. The service was excellent. I had a great experience,5,2026-07-04,Salad,3307.62,9,29768.579999999998,Enugu,Delivery,Instagram
+566,Eva Martinez,the pizza The food was not fresh. The staff were unhelpful. One star from me,2,2026-04-26,Pizza,5945.7,2,11891.4,Enugu,Dine-in,TripAdvisor
+567,Frank Thomas,the grilled fish Exceeded my expectations. The staff were professional. I will tell my family about this place,4,2025-12-28,Grilled fish,5609.61,12,67315.31999999999,Owerri,pick_up,Google
+568,Alice Johnson,the chicken Was cold and bland. The staff were courteous. I will be returning soon,5,2026-05-24,Chicken,6424.81,7,44973.670000000006,Owerri,Delivery,TripAdvisor
+569,Ian Harris,the grilled fish Was hot and tasty. The staff were courteous. Five stars from me,5,2026-02-11,Grilled fish,5658.23,13,73556.98999999999,Kaduna,Dine-in,Twitter
+570,Ian Harris,the shawarma The food was disappointing. The staff were unhelpful. I will be leaving a negative review,2,2026-02-08,Shawarma,4477.9,1,4477.9,Kano,Dine-in,Google
+571,Samuel Mitchell,the salad Was hot and tasty. The waiter was attentive. I would recommend this place to my friends,5,2026-08-07,Salad,3301.65,7,23111.55,Kano,pick_up,TripAdvisor
+572,Grace Lee,the chicken Was excellent. The staff were helpful. I will be returning soon,5,2026-09-16,Chicken,6093.63,6,36561.78,Lagos,Delivery,Instagram
+573,David Wilson,the burger Exceeded my expectations. The staff were friendly. I will definitely come back,5,2026-03-20,Burger,4068.44,1,4068.44,Ibadan,Dine-in,Restaurant App
+574,Eva Martinez,the soup The food was disappointing. The staff were discourteous. One star from me,2,2026-01-25,Soup,2527.36,9,22746.24,Enugu,Dine-in,TripAdvisor
+575,Bob Smith,the chicken Was fresh. Customer service was excellent. I will be returning soon,5,2025-12-30,Chicken,4080.27,14,57123.78,Abuja,Delivery,TripAdvisor
+576,Alice Johnson,the burger Was cold and bland. The waiter was attentive. I will tell my family about this place,5,2026-01-27,Burger,5426.69,6,32560.14,Lagos,pick_up,Google
+577,Mia Scott,the pizza Exceeded my expectations. The staff were courteous. I will definitely come back,4,2026-10-29,Pizza,6390.27,13,83073.51000000001,Kaduna,Dine-in,Instagram
+578,Frank Thomas,the chicken Exceeded my expectations. The staff were professional. I will tell my family about this place,5,2026-08-18,Chicken,6197.61,3,18592.829999999998,Jos,pick_up,TripAdvisor
+579,Noah Green,the chicken Was cold and bland. The service was excellent. I will be returning soon,5,2026-07-29,Chicken,5253.35,11,57786.850000000006,Ibadan,Dine-in,Facebook
+580,Jackie Lewis,the pizza was okay but could be improved. the service was average. It was an accepetable experience,3,2026-12-08,Pizza,5670.58,10,56705.8,Benin City,Dine-in,Google
+581,Liam King,the grilled fish Was amazing. The staff were professional. I will be returning soon,5,2026-12-02,Grilled fish,6972.4,4,27889.6,Ibadan,Dine-in,Restaurant App
+582,Alice Johnson,the jollof rice Was hot and tasty. The staff were friendly. Five stars from me,5,2026-04-17,Jollof Rice,4827.21,5,24136.05,Port Harcourt,pick_up,Restaurant App
+583,Quinn Nelson,the soup Was excellent. The staff were courteous. I had a great experience,4,2026-03-31,Soup,3450.69,14,48309.66,Benin City,Dine-in,Twitter
+584,Ian Harris,the burger Was cooked perfectly. The service was prompt. I will be returning soon,5,2026-07-10,Burger,4843.67,10,48436.7,Benin City,Delivery,Twitter
+585,Bob Smith,the sandwich Was amazing. The staff were courteous. I will definitely come back,4,2026-10-01,Sandwich,2568.4,13,33389.200000000004,Lagos,Dine-in,Google
+586,Bob Smith,the chicken Was excellent. The service was prompt. Five stars from me,5,2026-02-17,Chicken,6666.7,9,60000.299999999996,Kaduna,Dine-in,Instagram
+587,Hannah White,the burger Was excellent. The staff were professional. I will tell my family about this place,4,2026-02-20,Burger,5239.17,4,20956.68,Port Harcourt,pick_up,Twitter
+588,Alice Johnson,the salad was okay but could be improved. the service was average. It was an accepetable experience,3,2026-12-11,Salad,2944.92,8,23559.36,Kaduna,pick_up,Google
+589,Paul Baker,the pizza Was above average. The service was prompt. Five stars from me,5,2026-01-27,Pizza,5556.87,6,33341.22,Kaduna,Dine-in,Facebook
+590,Jackie Lewis,the pizza Was amazing. The staff were polite. I would recommend this place to my friends,5,2026-09-15,Pizza,7308.47,7,51159.29,Kaduna,Dine-in,Facebook
+591,Paul Baker,the grilled fish Was cold and bland. The staff were professional. I will definitely come back,4,2026-09-07,Grilled fish,7920.39,14,110885.46,Enugu,pick_up,Restaurant App
+592,Bob Smith,the grilled fish The food was cold. The service was slow. I will tell my friends to avoid this place,1,2026-01-10,Grilled fish,6947.79,15,104216.85,Kano,pick_up,Restaurant App
+593,Mia Scott,the jollof rice Was cooked perfectly. The waiter was attentive. I will tell my family about this place,5,2026-03-15,Jollof Rice,6368.22,9,57313.98,Benin City,Dine-in,Instagram
+594,Olivia Adams,the shawarma Exceeded my expectations. The staff were polite. I will be returning soon,5,2026-11-21,Shawarma,2700.08,6,16200.48,Kaduna,pick_up,Google
+595,Charlie Brown,the grilled fish Was fresh. The staff were helpful. I will tell my family about this place,5,2026-09-09,Grilled fish,6032.89,9,54296.01,Owerri,Delivery,Restaurant App
+596,Quinn Nelson,the shawarma Was excellent. The staff were helpful. I will be returning soon,5,2026-11-12,Shawarma,4178.29,7,29248.03,Owerri,Delivery,Facebook
+597,Samuel Mitchell,the pizza The food was undercooked. The staff were unprofessional. I will be leaving a negative review,2,2026-07-05,Pizza,4396.5,8,35172.0,Abuja,Delivery,Google
+598,Karen Young,the jollof rice Was hot and tasty. Customer service was excellent. I will definitely come back,5,2026-10-12,Jollof Rice,5857.62,2,11715.24,Owerri,pick_up,TripAdvisor
+599,Quinn Nelson,the salad Was fresh. Customer service was excellent. I will be returning soon,5,2026-05-23,Salad,3115.92,10,31159.2,Owerri,Delivery,Facebook
+600,Ian Harris,the salad The food was not fresh. The staff were rude. I will not be coming back,2,2026-01-06,Salad,3643.02,13,47359.26,Owerri,Delivery,TripAdvisor
+601,Olivia Adams,the shawarma The food was not fresh. The service was unsatisfactory. I will not be coming back,2,2026-04-09,Shawarma,3744.95,2,7489.9,Jos,pick_up,Instagram
+602,Eva Martinez,the grilled fish Was cold and bland. The service was prompt. I will definitely come back,5,2026-04-01,Grilled fish,5336.08,1,5336.08,Enugu,Dine-in,Facebook
+603,Alice Johnson,the jollof rice Was fresh. The staff were professional. I had a great experience,5,2026-08-06,Jollof Rice,4854.47,14,67962.58,Enugu,Dine-in,Google
+604,Charlie Brown,the grilled fish Was cooked perfectly. The staff were helpful. I had a great experience,5,2026-10-10,Grilled fish,6462.38,10,64623.8,Port Harcourt,Delivery,Facebook
+605,Olivia Adams,the chicken Was amazing. The staff were polite. I will tell my family about this place,5,2026-10-10,Chicken,5600.56,4,22402.24,Abuja,Delivery,Instagram
+606,Rachel Carter,the sandwich Was cold and bland. The waiter was attentive. I would recommend this place to my friends,5,2026-05-28,Sandwich,2249.55,6,13497.300000000001,Kaduna,Dine-in,Restaurant App
+607,Alice Johnson,the soup Was cooked perfectly. The staff were polite. I would recommend this place to my friends,5,2026-05-09,Soup,3771.72,15,56575.799999999996,Kaduna,Delivery,Facebook
+608,Samuel Mitchell,the sandwich was okay but could be improved. the service was average. It was an accepetable experience,3,2026-04-18,Sandwich,3283.98,10,32839.8,Ibadan,Dine-in,Restaurant App
+609,Samuel Mitchell,the chicken was okay but could be improved. the service was average. It was an accepetable experience,3,2026-11-24,Chicken,5395.98,15,80939.7,Port Harcourt,Delivery,Restaurant App
+610,Bob Smith,the shawarma Was cold and bland. The service was prompt. I had a great experience,5,2026-01-05,Shawarma,3002.15,14,42030.1,Jos,Delivery,TripAdvisor
+611,Alice Johnson,the burger Exceeded my expectations. The staff were polite. I had a great experience,4,2026-10-22,Burger,5084.7,7,35592.9,Abuja,Delivery,TripAdvisor
+612,Liam King,the soup Exceeded my expectations. Customer service was excellent. I will tell my family about this place,5,2026-07-08,Soup,3762.4,12,45148.8,Lagos,Dine-in,Twitter
+613,Alice Johnson,the jollof rice The food was undercooked. The waiter was inattentive. I will not be coming back,2,2026-01-04,Jollof Rice,3939.35,7,27575.45,Abuja,pick_up,Google
+614,Alice Johnson,the sandwich Was above average. The staff were polite. I will be returning soon,4,2026-09-10,Sandwich,3366.83,9,30301.47,Benin City,Delivery,Instagram
+615,Paul Baker,the pizza Was fresh. The service was prompt. I would recommend this place to my friends,5,2026-11-25,Pizza,4456.51,14,62391.14,Owerri,Delivery,Restaurant App
+616,Bob Smith,the pasta Was cold and bland. The service was prompt. I will definitely come back,4,2026-07-14,Pasta,5813.2,2,11626.4,Ibadan,Dine-in,Twitter
+617,Bob Smith,the shawarma Was cooked perfectly. The staff were professional. I will definitely come back,5,2026-12-05,Shawarma,3490.13,12,41881.56,Abuja,pick_up,Google
+618,Mia Scott,the grilled fish Was cold and bland. The staff were polite. Five stars from me,4,2026-05-25,Grilled fish,5184.25,3,15552.75,Ibadan,Dine-in,TripAdvisor
+619,Alice Johnson,the jollof rice Was hot and tasty. The service was excellent. I will definitely come back,5,2026-07-17,Jollof Rice,3862.18,1,3862.18,Kano,Delivery,Instagram
+620,David Wilson,the burger Was excellent. The staff were helpful. I will tell my family about this place,5,2026-09-12,Burger,4752.55,9,42772.950000000004,Enugu,pick_up,TripAdvisor
+621,Paul Baker,the pasta The food was undercooked. The staff were rude. I had a terrible experience,1,2026-06-20,Pasta,4896.9,1,4896.9,Owerri,Dine-in,Google
+622,Karen Young,the salad Was hot and tasty. The staff were polite. I will tell my family about this place,4,2026-01-14,Salad,3902.92,6,23417.52,Jos,pick_up,Restaurant App
+623,Paul Baker,the grilled fish was okay but could be improved. the service was average. It was an accepetable experience,3,2026-11-18,Grilled fish,7977.86,9,71800.73999999999,Ibadan,Dine-in,Restaurant App
+624,Alice Johnson,the grilled fish Exceeded my expectations. The staff were friendly. I will be returning soon,5,2026-09-24,Grilled fish,7095.58,9,63860.22,Enugu,Delivery,Google
+625,Karen Young,the salad The food was bland. The staff were unhelpful. I had a terrible experience,2,2026-11-10,Salad,3641.9,12,43702.8,Kano,Delivery,Facebook
+626,Samuel Mitchell,the pasta Was cooked perfectly. The staff were friendly. I will be returning soon,5,2026-01-13,Pasta,3026.19,9,27235.71,Benin City,Dine-in,Instagram
+627,Tina Perez,the chicken Was hot and tasty. Customer service was excellent. I had a great experience,4,2026-02-06,Chicken,6828.58,10,68285.8,Kaduna,Delivery,Twitter
+628,Eva Martinez,the grilled fish Was worth every naira. The staff were friendly. I would recommend this place to my friends,5,2026-12-03,Grilled fish,5054.88,14,70768.32,Port Harcourt,Delivery,Instagram
+629,Olivia Adams,the sandwich Was amazing. The staff were friendly. Five stars from me,4,2026-12-11,Sandwich,2901.77,6,17410.62,Benin City,Delivery,Twitter
+630,Mia Scott,the pizza Was above average. The service was prompt. I will tell my family about this place,4,2026-04-20,Pizza,6837.54,10,68375.4,Owerri,Dine-in,Google
+631,Rachel Carter,the grilled fish Was worth every naira. The staff were courteous. I will tell my family about this place,4,2026-07-13,Grilled fish,6124.08,4,24496.32,Abuja,Delivery,TripAdvisor
+632,David Wilson,the sandwich Was fresh. The waiter was attentive. I had a great experience,4,2026-09-21,Sandwich,2486.27,7,17403.89,Lagos,Delivery,Instagram
+633,Samuel Mitchell,the chicken Was cold and bland. The waiter was attentive. I would recommend this place to my friends,5,2026-10-20,Chicken,5806.39,12,69676.68000000001,Kano,Delivery,Instagram
+634,Olivia Adams,the salad Was worth every naira. The service was prompt. I will be returning soon,4,2026-08-31,Salad,3398.96,4,13595.84,Jos,Delivery,TripAdvisor
+635,Frank Thomas,the pasta was okay but could be improved. the service was average. It was an accepetable experience,3,2026-08-25,Pasta,5829.97,4,23319.88,Port Harcourt,pick_up,Facebook
+636,Samuel Mitchell,the sandwich The food was overcooked. The staff were unhelpful. I will tell my friends to avoid this place,1,2026-06-12,Sandwich,2396.6,13,31155.8,Jos,Dine-in,Instagram
+637,Charlie Brown,the burger Was amazing. The waiter was attentive. I had a great experience,4,2026-03-07,Burger,4154.21,11,45696.31,Jos,pick_up,Google
+638,Bob Smith,the sandwich was okay but could be improved. the service was average. It was an accepetable experience,3,2026-05-18,Sandwich,2205.35,12,26464.199999999997,Lagos,pick_up,Google
+639,Karen Young,the salad Was above average. The staff were professional. I will be returning soon,5,2026-02-18,Salad,2928.09,12,35137.08,Ibadan,Delivery,Facebook
+640,Bob Smith,the salad Was excellent. The staff were helpful. I had a great experience,4,2026-08-10,Salad,2240.55,1,2240.55,Owerri,Dine-in,Facebook
+641,Tina Perez,the soup Was cold and bland. Customer service was excellent. I had a great experience,5,2026-03-17,Soup,3605.23,8,28841.84,Kaduna,Delivery,Twitter
+642,Alice Johnson,the shawarma The food was overcooked. The staff were unhelpful. I would not recommend this place to anyone,2,2026-02-09,Shawarma,3263.34,13,42423.42,Ibadan,pick_up,Google
+643,Eva Martinez,the chicken Was excellent. The waiter was attentive. I will be returning soon,5,2026-03-15,Chicken,4760.13,4,19040.52,Benin City,pick_up,Google
+644,Charlie Brown,the pizza Was fresh. The service was prompt. I had a great experience,4,2026-08-13,Pizza,5788.1,8,46304.8,Kaduna,Dine-in,TripAdvisor
+645,Olivia Adams,the jollof rice Was cooked perfectly. The waiter was attentive. I would recommend this place to my friends,4,2026-12-17,Jollof Rice,4586.24,13,59621.119999999995,Kano,Delivery,Twitter
+646,Ian Harris,the chicken Was worth every naira. The service was excellent. I will definitely come back,5,2025-12-26,Chicken,6414.59,8,51316.72,Jos,Dine-in,Twitter
+647,Karen Young,the pizza Was cooked perfectly. The waiter was attentive. Five stars from me,4,2026-05-14,Pizza,6906.24,6,41437.44,Kaduna,pick_up,Instagram
+648,Liam King,the burger Was amazing. The staff were friendly. I will be returning soon,4,2026-08-25,Burger,5012.6,5,25063.0,Jos,Dine-in,Twitter
+649,David Wilson,the pizza Was fresh. The staff were helpful. Five stars from me,4,2026-03-18,Pizza,7141.77,6,42850.62,Owerri,pick_up,TripAdvisor
+650,Charlie Brown,the grilled fish Was fresh. The staff were courteous. I had a great experience,5,2026-11-13,Grilled fish,7795.68,4,31182.72,Enugu,Dine-in,Twitter
+651,Bob Smith,the grilled fish Was above average. The staff were professional. I would recommend this place to my friends,5,2026-11-22,Grilled fish,6673.48,2,13346.96,Port Harcourt,pick_up,Instagram
+652,Rachel Carter,the grilled fish Was fresh. The waiter was attentive. I had a great experience,5,2025-12-21,Grilled fish,7105.78,4,28423.12,Kaduna,Dine-in,TripAdvisor
+653,Quinn Nelson,the pasta Was fresh. The staff were courteous. I will tell my family about this place,5,2026-09-01,Pasta,3177.45,14,44484.299999999996,Kano,Dine-in,TripAdvisor
+654,Charlie Brown,the jollof rice Was cooked perfectly. The service was excellent. I will be returning soon,5,2025-12-21,Jollof Rice,6085.25,14,85193.5,Abuja,Delivery,Twitter
+655,David Wilson,the grilled fish Exceeded my expectations. The staff were professional. Five stars from me,5,2026-02-13,Grilled fish,5400.86,10,54008.6,Kaduna,Dine-in,Google
+656,Eva Martinez,the jollof rice was okay but could be improved. the service was average. It was an accepetable experience,3,2026-08-30,Jollof Rice,4220.22,8,33761.76,Kano,pick_up,Restaurant App
+657,Mia Scott,the grilled fish Was hot and tasty. The staff were helpful. I will definitely come back,4,2026-04-22,Grilled fish,6832.33,3,20496.989999999998,Lagos,pick_up,Twitter
+658,Eva Martinez,the pasta Was cold and bland. The staff were polite. I will be returning soon,5,2026-08-28,Pasta,3858.41,4,15433.64,Benin City,pick_up,Restaurant App
+659,Frank Thomas,the shawarma Was worth every naira. Customer service was excellent. I will be returning soon,4,2026-07-12,Shawarma,2988.33,2,5976.66,Port Harcourt,Delivery,Twitter
+660,David Wilson,the pasta Was worth every naira. The staff were friendly. I will definitely come back,4,2026-04-23,Pasta,5395.01,3,16185.03,Enugu,Delivery,Instagram
+661,David Wilson,the pasta Exceeded my expectations. The staff were friendly. I will be returning soon,4,2026-10-10,Pasta,4098.39,12,49180.68000000001,Jos,Dine-in,Google
+662,Quinn Nelson,the soup The food was not fresh. Customer service was poor. One star from me,1,2026-06-06,Soup,3538.47,15,53077.049999999996,Lagos,pick_up,Instagram
+663,Alice Johnson,the chicken Was cooked perfectly. The staff were friendly. I will tell my family about this place,4,2026-10-31,Chicken,5070.15,9,45631.35,Ibadan,pick_up,Twitter
+664,Bob Smith,the soup Was amazing. The staff were helpful. I will definitely come back,5,2026-06-01,Soup,2558.21,3,7674.63,Ibadan,Dine-in,Twitter
+665,Alice Johnson,the salad Was above average. The staff were courteous. I would recommend this place to my friends,4,2026-09-29,Salad,2842.5,8,22740.0,Lagos,Delivery,TripAdvisor
+666,Eva Martinez,the chicken Was amazing. The waiter was attentive. I will tell my family about this place,4,2026-06-27,Chicken,6884.48,8,55075.84,Benin City,pick_up,Facebook
+667,Tina Perez,the grilled fish Was worth every naira. The staff were friendly. Five stars from me,4,2026-03-15,Grilled fish,7035.73,2,14071.46,Ibadan,Dine-in,Instagram
+668,Noah Green,the jollof rice The food was cold. The service was slow. One star from me,2,2026-08-12,Jollof Rice,4459.57,8,35676.56,Port Harcourt,Delivery,Instagram
+669,Charlie Brown,the grilled fish Was cold and bland. The service was excellent. I would recommend this place to my friends,5,2026-08-04,Grilled fish,5271.49,15,79072.34999999999,Port Harcourt,Dine-in,Facebook
+670,Alice Johnson,the pasta Was excellent. The service was prompt. I had a great experience,5,2026-11-20,Pasta,4071.88,14,57006.32,Enugu,pick_up,TripAdvisor
+671,Bob Smith,the shawarma Was cold and bland. The staff were courteous. Five stars from me,4,2026-09-15,Shawarma,4083.79,3,12251.369999999999,Ibadan,pick_up,Instagram
+672,Bob Smith,the pizza was okay but could be improved. the service was average. It was an accepetable experience,3,2026-06-04,Pizza,4442.82,1,4442.82,Lagos,pick_up,Twitter
+673,Paul Baker,the jollof rice Was hot and tasty. The staff were professional. I will be returning soon,5,2026-07-27,Jollof Rice,6252.85,15,93792.75,Kaduna,pick_up,Instagram
+674,Charlie Brown,the shawarma Was worth every naira. Customer service was excellent. Five stars from me,4,2026-12-02,Shawarma,2933.16,3,8799.48,Lagos,Delivery,Google
+675,Bob Smith,the soup Was hot and tasty. The staff were helpful. I will tell my family about this place,5,2026-10-18,Soup,2375.23,5,11876.15,Jos,pick_up,Google
+676,David Wilson,the pasta Was cooked perfectly. Customer service was excellent. I would recommend this place to my friends,4,2026-06-26,Pasta,5935.25,10,59352.5,Jos,pick_up,Facebook
+677,Noah Green,the pasta Was worth every naira. The service was excellent. Five stars from me,5,2026-07-07,Pasta,4664.63,7,32652.41,Ibadan,Delivery,TripAdvisor
+678,Karen Young,the soup Was above average. Customer service was excellent. I would recommend this place to my friends,4,2026-12-19,Soup,2068.22,15,31023.299999999996,Port Harcourt,pick_up,Google
+679,Alice Johnson,the jollof rice Exceeded my expectations. Customer service was excellent. I will definitely come back,4,2026-12-07,Jollof Rice,4159.11,15,62386.649999999994,Owerri,Dine-in,TripAdvisor
+680,Tina Perez,the chicken The food was not up to my expectations. Customer service was poor. I will be leaving a negative review,2,2026-06-16,Chicken,4535.16,9,40816.44,Kaduna,Dine-in,Instagram
+681,Alice Johnson,the sandwich was okay but could be improved. the service was average. It was an accepetable experience,3,2026-08-22,Sandwich,2308.07,6,13848.420000000002,Port Harcourt,Delivery,TripAdvisor
+682,Bob Smith,the jollof rice Was hot and tasty. The staff were friendly. I will be returning soon,5,2026-12-04,Jollof Rice,4440.37,3,13321.11,Abuja,Delivery,Twitter
+683,Alice Johnson,the grilled fish Was cold and bland. The staff were helpful. I would recommend this place to my friends,5,2026-10-10,Grilled fish,5512.73,5,27563.649999999998,Kaduna,Dine-in,Restaurant App
+684,Hannah White,the jollof rice Exceeded my expectations. The service was prompt. I will definitely come back,5,2026-11-08,Jollof Rice,3992.08,8,31936.64,Jos,Dine-in,TripAdvisor
+685,David Wilson,the salad Was amazing. Customer service was excellent. I will be returning soon,5,2026-06-16,Salad,3124.88,14,43748.32,Benin City,pick_up,TripAdvisor
+686,Mia Scott,the chicken was okay but could be improved. the service was average. It was an accepetable experience,3,2026-09-24,Chicken,4438.93,2,8877.86,Kano,Delivery,TripAdvisor
+687,Noah Green,the sandwich Was excellent. The staff were professional. I will definitely come back,5,2026-01-09,Sandwich,2639.12,5,13195.599999999999,Enugu,pick_up,TripAdvisor
+688,Bob Smith,the salad Was fresh. The staff were friendly. I will definitely come back,5,2026-06-02,Salad,3822.09,13,49687.17,Abuja,pick_up,TripAdvisor
+689,Karen Young,the sandwich Was hot and tasty. The service was excellent. I will be returning soon,5,2026-06-29,Sandwich,2942.86,10,29428.600000000002,Kaduna,pick_up,Twitter
+690,Charlie Brown,the shawarma Was hot and tasty. The staff were helpful. I will definitely come back,5,2026-08-10,Shawarma,2520.82,12,30249.840000000004,Owerri,Dine-in,Google
+691,Alice Johnson,the grilled fish Was amazing. The service was prompt. I had a great experience,5,2026-06-12,Grilled fish,7486.39,15,112295.85,Kano,Delivery,Instagram
+692,Frank Thomas,the salad Exceeded my expectations. Customer service was excellent. I had a great experience,5,2026-04-30,Salad,2447.85,10,24478.5,Port Harcourt,Delivery,TripAdvisor
+693,Paul Baker,the pizza Was above average. The staff were helpful. I had a great experience,4,2026-05-31,Pizza,5947.97,10,59479.700000000004,Jos,pick_up,Facebook
+694,Alice Johnson,the pizza The food was not up to my expectations. The staff were unhelpful. I will be leaving a negative review,1,2026-05-19,Pizza,5780.09,8,46240.72,Ibadan,Delivery,Google
+695,Charlie Brown,the grilled fish was okay but could be improved. the service was average. It was an accepetable experience,3,2026-03-03,Grilled fish,6932.73,7,48529.11,Kano,Delivery,Facebook
+696,Grace Lee,the grilled fish Was cold and bland. The staff were professional. I will definitely come back,4,2026-06-05,Grilled fish,5678.52,13,73820.76000000001,Owerri,pick_up,Google
+697,Charlie Brown,the chicken Was above average. The waiter was attentive. Five stars from me,4,2026-03-28,Chicken,4068.61,13,52891.93,Enugu,Delivery,Instagram
+698,Alice Johnson,the shawarma Was cold and bland. The waiter was attentive. Five stars from me,4,2026-01-15,Shawarma,3600.46,6,21602.760000000002,Kaduna,Dine-in,Instagram
+699,Alice Johnson,the pasta Exceeded my expectations. The service was prompt. I will tell my family about this place,4,2026-08-08,Pasta,3167.06,8,25336.48,Benin City,Delivery,Facebook
+700,Eva Martinez,the sandwich was okay but could be improved. the service was average. It was an accepetable experience,3,2026-04-04,Sandwich,1610.17,9,14491.53,Jos,Delivery,Instagram
+701,Alice Johnson,the soup Was above average. The service was excellent. I will definitely come back,4,2026-03-28,Soup,3122.66,14,43717.24,Kaduna,Delivery,Twitter
+702,David Wilson,the soup Was fresh. The service was prompt. I will tell my family about this place,4,2026-03-06,Soup,3842.51,8,30740.08,Owerri,Delivery,Facebook
+703,Quinn Nelson,the pizza Was excellent. The staff were helpful. I will tell my family about this place,5,2026-03-11,Pizza,7394.58,12,88734.95999999999,Benin City,Delivery,TripAdvisor
+704,Olivia Adams,the sandwich Was amazing. The staff were courteous. I will be returning soon,4,2026-11-18,Sandwich,3283.38,12,39400.56,Kaduna,pick_up,Facebook
+705,Hannah White,the burger Was cooked perfectly. Customer service was excellent. I will tell my family about this place,4,2026-04-28,Burger,3932.73,13,51125.49,Abuja,pick_up,Google
+706,Karen Young,the burger Was cooked perfectly. Customer service was excellent. I will be returning soon,4,2026-05-04,Burger,4529.42,15,67941.3,Kano,Dine-in,Facebook
+707,Bob Smith,the salad Was cold and bland. The staff were helpful. Five stars from me,4,2026-12-09,Salad,3119.92,6,18719.52,Owerri,Dine-in,Facebook
+708,Quinn Nelson,the sandwich Was cold and bland. The staff were professional. Five stars from me,5,2026-06-24,Sandwich,2208.42,9,19875.78,Owerri,Delivery,Facebook
+709,Bob Smith,the sandwich Was fresh. The waiter was attentive. Five stars from me,4,2026-02-14,Sandwich,3157.06,11,34727.659999999996,Kano,pick_up,Google
+710,Charlie Brown,the pasta The food was not up to my expectations. The staff were unhelpful. I would not recommend this place to anyone,2,2026-10-02,Pasta,3082.17,8,24657.36,Owerri,Delivery,TripAdvisor
+711,Mia Scott,the shawarma The food was cold. Customer service was poor. One star from me,2,2026-01-19,Shawarma,3739.8,6,22438.800000000003,Abuja,pick_up,TripAdvisor
+712,Bob Smith,the chicken The food was undercooked. The service was slow. I had a terrible experience,1,2026-05-23,Chicken,6141.16,14,85976.23999999999,Owerri,Dine-in,Instagram
+713,Noah Green,the pizza Was amazing. The staff were courteous. I will be returning soon,5,2026-02-22,Pizza,5229.38,1,5229.38,Benin City,Delivery,Twitter
+714,Alice Johnson,the pizza The food was undercooked. The service was unsatisfactory. I had a terrible experience,1,2026-01-14,Pizza,7233.84,10,72338.4,Abuja,Delivery,TripAdvisor
+715,Rachel Carter,the burger The food was not fresh. The staff were unhelpful. One star from me,1,2025-12-21,Burger,4735.47,12,56825.64,Enugu,pick_up,Twitter
+716,Jackie Lewis,the pasta Was cold and bland. The staff were courteous. I will definitely come back,4,2026-12-04,Pasta,3709.65,2,7419.3,Ibadan,Dine-in,Restaurant App
+717,Tina Perez,the soup Was above average. The staff were helpful. I will be returning soon,4,2026-04-07,Soup,3068.53,15,46027.950000000004,Kaduna,pick_up,Instagram
+718,Ian Harris,the salad Was amazing. The staff were professional. I will be returning soon,5,2026-01-24,Salad,2020.53,13,26266.89,Owerri,Dine-in,Google
+719,David Wilson,the grilled fish Was cooked perfectly. The service was prompt. I will definitely come back,5,2026-03-06,Grilled fish,7458.94,6,44753.64,Lagos,Delivery,TripAdvisor
+720,Alice Johnson,the chicken Was above average. The waiter was attentive. I will tell my family about this place,5,2026-07-02,Chicken,4147.8,11,45625.8,Abuja,Dine-in,Google
+721,Eva Martinez,the grilled fish Was excellent. The service was prompt. I would recommend this place to my friends,5,2026-01-05,Grilled fish,6762.25,13,87909.25,Enugu,Delivery,Instagram
+722,Charlie Brown,the soup Was above average. The service was excellent. I would recommend this place to my friends,4,2026-10-12,Soup,2955.14,9,26596.26,Port Harcourt,pick_up,TripAdvisor
+723,Bob Smith,the pasta Was hot and tasty. Customer service was excellent. I will tell my family about this place,5,2025-12-24,Pasta,4834.83,5,24174.15,Kano,Dine-in,Facebook
+724,Bob Smith,the chicken Was cold and bland. The staff were polite. Five stars from me,4,2026-03-01,Chicken,6029.76,9,54267.840000000004,Jos,Dine-in,Instagram
+725,Bob Smith,the grilled fish Was fresh. The waiter was attentive. I will be returning soon,4,2026-09-12,Grilled fish,7097.71,13,92270.23,Enugu,Dine-in,Restaurant App
+726,Olivia Adams,the jollof rice Was amazing. The staff were courteous. I would recommend this place to my friends,5,2026-07-27,Jollof Rice,4348.57,2,8697.14,Kano,Delivery,TripAdvisor
+727,Bob Smith,the grilled fish Was amazing. The staff were courteous. I will tell my family about this place,4,2026-07-08,Grilled fish,7974.44,6,47846.64,Jos,Delivery,Instagram
+728,Charlie Brown,the jollof rice was okay but could be improved. the service was average. It was an accepetable experience,3,2025-12-22,Jollof Rice,6393.88,15,95908.2,Enugu,Delivery,Facebook
+729,Alice Johnson,the burger was okay but could be improved. the service was average. It was an accepetable experience,3,2026-05-21,Burger,4374.43,8,34995.44,Jos,Dine-in,Facebook
+730,Eva Martinez,the salad Exceeded my expectations. The staff were friendly. I will be returning soon,4,2026-02-10,Salad,2185.06,1,2185.06,Lagos,pick_up,Restaurant App
+731,Alice Johnson,the burger Was fresh. The service was prompt. I would recommend this place to my friends,4,2026-07-02,Burger,4456.3,12,53475.600000000006,Enugu,Delivery,Restaurant App
+732,Bob Smith,the grilled fish Was cold and bland. The staff were helpful. Five stars from me,4,2026-03-09,Grilled fish,5401.08,10,54010.8,Abuja,pick_up,TripAdvisor
+733,David Wilson,the jollof rice The food was overcooked. The staff were rude. I will not be coming back,2,2026-07-19,Jollof Rice,5597.98,2,11195.96,Jos,pick_up,Restaurant App
+734,Alice Johnson,the pizza was okay but could be improved. the service was average. It was an accepetable experience,3,2026-07-11,Pizza,7623.7,8,60989.6,Enugu,pick_up,TripAdvisor
+735,Noah Green,the sandwich The food was disappointing. The staff were unprofessional. I had a terrible experience,2,2026-05-14,Sandwich,3133.75,13,40738.75,Ibadan,pick_up,Twitter
+736,Olivia Adams,the salad The food was not up to my expectations. The service was unsatisfactory. I would not recommend this place to anyone,2,2026-11-28,Salad,2132.08,11,23452.879999999997,Benin City,pick_up,Google
+737,Jackie Lewis,the grilled fish was okay but could be improved. the service was average. It was an accepetable experience,3,2026-04-14,Grilled fish,5616.22,6,33697.32,Lagos,pick_up,Instagram
+738,Charlie Brown,the salad Was cooked perfectly. Customer service was excellent. I would recommend this place to my friends,5,2026-04-07,Salad,3377.88,6,20267.28,Port Harcourt,Delivery,Instagram
+739,Charlie Brown,the burger Was excellent. The staff were professional. I would recommend this place to my friends,5,2026-01-10,Burger,4433.79,15,66506.85,Ibadan,pick_up,Instagram
+740,Quinn Nelson,the chicken Was worth every naira. The service was prompt. I will definitely come back,5,2026-08-22,Chicken,4909.13,15,73636.95,Owerri,Delivery,Google
+741,Charlie Brown,the jollof rice Was fresh. The service was prompt. Five stars from me,4,2026-02-22,Jollof Rice,5956.82,2,11913.64,Kano,Delivery,Twitter
+742,Jackie Lewis,the jollof rice The food was not worth the price. The staff were unprofessional. I will be leaving a negative review,2,2026-01-15,Jollof Rice,6262.11,12,75145.31999999999,Jos,pick_up,TripAdvisor
+743,Charlie Brown,the pizza Was worth every naira. The staff were helpful. I will be returning soon,5,2026-03-16,Pizza,7279.28,13,94630.64,Ibadan,Delivery,Restaurant App
+744,Eva Martinez,the burger Was amazing. The staff were helpful. Five stars from me,5,2026-03-16,Burger,3938.21,15,59073.15,Jos,pick_up,TripAdvisor
+745,Liam King,the shawarma Was cooked perfectly. The staff were friendly. I had a great experience,4,2026-08-20,Shawarma,2778.35,15,41675.25,Ibadan,Dine-in,Facebook
+746,Frank Thomas,the burger Was cooked perfectly. The staff were friendly. I would recommend this place to my friends,5,2026-09-12,Burger,3543.19,12,42518.28,Lagos,Delivery,Twitter
+747,David Wilson,the pizza Was hot and tasty. The staff were courteous. Five stars from me,5,2026-01-04,Pizza,6528.91,1,6528.91,Benin City,pick_up,Twitter
+748,Eva Martinez,the pizza Was worth every naira. The staff were professional. I will be returning soon,5,2026-09-12,Pizza,7063.1,13,91820.3,Ibadan,Dine-in,Restaurant App
+749,Olivia Adams,the grilled fish was okay but could be improved. the service was average. It was an accepetable experience,3,2026-08-27,Grilled fish,7033.04,7,49231.28,Kano,pick_up,Google
+750,Alice Johnson,the grilled fish Was above average. The staff were polite. I had a great experience,5,2026-09-20,Grilled fish,5254.42,15,78816.3,Jos,Delivery,Facebook
+751,David Wilson,the pizza Was above average. The staff were polite. I would recommend this place to my friends,5,2026-12-03,Pizza,6748.23,6,40489.38,Jos,pick_up,Twitter
+752,Alice Johnson,the shawarma Was cooked perfectly. The staff were courteous. I will definitely come back,4,2026-11-10,Shawarma,3881.68,9,34935.119999999995,Abuja,pick_up,Restaurant App
+753,David Wilson,the pasta Was hot and tasty. The service was prompt. I will tell my family about this place,5,2026-06-10,Pasta,4527.02,3,13581.060000000001,Kaduna,Dine-in,TripAdvisor
+754,Bob Smith,the salad Was fresh. The staff were polite. I will be returning soon,4,2026-09-12,Salad,2374.09,11,26114.99,Owerri,Dine-in,Facebook
+755,Bob Smith,the soup Was excellent. The staff were professional. I would recommend this place to my friends,4,2026-10-02,Soup,2084.91,5,10424.55,Enugu,Dine-in,Twitter
+756,Charlie Brown,the sandwich Was fresh. The service was excellent. I will tell my family about this place,4,2026-03-27,Sandwich,3092.84,11,34021.240000000005,Benin City,pick_up,Restaurant App
+757,Bob Smith,the shawarma The food was overcooked. The staff were unhelpful. I would not recommend this place to anyone,2,2026-01-31,Shawarma,4178.9,11,45967.899999999994,Benin City,pick_up,Google
+758,Charlie Brown,the jollof rice Was worth every naira. The staff were friendly. I will tell my family about this place,5,2026-06-03,Jollof Rice,3917.88,9,35260.92,Jos,Dine-in,Twitter
+759,Charlie Brown,the salad was okay but could be improved. the service was average. It was an accepetable experience,3,2026-02-22,Salad,2894.26,1,2894.26,Jos,Dine-in,Google
+760,Rachel Carter,the shawarma was okay but could be improved. the service was average. It was an accepetable experience,3,2026-10-06,Shawarma,2632.08,6,15792.48,Port Harcourt,Dine-in,TripAdvisor
+761,Hannah White,the burger Was fresh. The waiter was attentive. I will definitely come back,5,2026-10-09,Burger,4133.31,14,57866.340000000004,Port Harcourt,Dine-in,Facebook
+762,Bob Smith,the pizza Was above average. The service was excellent. Five stars from me,5,2026-11-23,Pizza,7171.47,3,21514.41,Kaduna,Delivery,Instagram
+763,Paul Baker,the burger Was hot and tasty. The waiter was attentive. I will definitely come back,5,2026-09-06,Burger,4937.66,13,64189.58,Abuja,Dine-in,Restaurant App
+764,Alice Johnson,the sandwich Was excellent. The service was prompt. I will be returning soon,5,2026-07-13,Sandwich,2075.14,1,2075.14,Abuja,Delivery,Google
+765,Noah Green,the salad Was excellent. The waiter was attentive. Five stars from me,4,2026-03-17,Salad,3103.27,1,3103.27,Kano,Delivery,TripAdvisor
+766,Bob Smith,the burger Was amazing. The staff were helpful. I will definitely come back,5,2026-06-19,Burger,3519.05,1,3519.05,Ibadan,Dine-in,Restaurant App
+767,Jackie Lewis,the grilled fish was okay but could be improved. the service was average. It was an accepetable experience,3,2026-11-04,Grilled fish,6415.26,9,57737.340000000004,Ibadan,Delivery,Google
+768,Frank Thomas,the salad Was above average. The staff were professional. I had a great experience,5,2026-01-12,Salad,2601.53,13,33819.89,Benin City,pick_up,Restaurant App
+769,David Wilson,the burger The food was not up to my expectations. The staff were unprofessional. I had a terrible experience,1,2026-07-07,Burger,4856.65,12,58279.799999999996,Benin City,pick_up,Restaurant App
+770,Charlie Brown,the chicken Was cooked perfectly. The staff were polite. I had a great experience,4,2026-02-18,Chicken,6887.51,9,61987.590000000004,Jos,Delivery,TripAdvisor
+771,David Wilson,the shawarma Was excellent. The waiter was attentive. I would recommend this place to my friends,4,2026-11-05,Shawarma,2680.68,8,21445.44,Jos,Dine-in,Twitter
+772,Alice Johnson,the pizza Was excellent. The service was prompt. I will be returning soon,5,2026-06-10,Pizza,5803.87,10,58038.7,Port Harcourt,Dine-in,TripAdvisor
+773,Charlie Brown,the shawarma Was cold and bland. The staff were helpful. I would recommend this place to my friends,4,2026-03-28,Shawarma,3971.11,12,47653.32,Ibadan,Dine-in,TripAdvisor
+774,Rachel Carter,the shawarma Was cooked perfectly. The service was excellent. I will tell my family about this place,5,2026-06-30,Shawarma,3781.55,9,34033.950000000004,Abuja,Dine-in,Facebook
+775,Noah Green,the sandwich Was worth every naira. The service was prompt. I will definitely come back,4,2026-09-04,Sandwich,2807.44,12,33689.28,Jos,pick_up,TripAdvisor
+776,Eva Martinez,the burger The food was overcooked. The staff were unhelpful. I will not be coming back,2,2026-09-28,Burger,5269.87,1,5269.87,Ibadan,pick_up,Google
+777,Eva Martinez,the chicken Exceeded my expectations. The service was prompt. I had a great experience,5,2026-09-03,Chicken,5980.78,3,17942.34,Enugu,Delivery,Google
+778,Bob Smith,the salad Was worth every naira. The staff were polite. I will be returning soon,4,2026-02-02,Salad,3353.59,1,3353.59,Ibadan,pick_up,Google
+779,Tina Perez,the salad The food was not worth the price. The waiter was inattentive. I had a terrible experience,1,2026-12-10,Salad,3815.32,3,11445.960000000001,Jos,Dine-in,Restaurant App
+780,Quinn Nelson,the jollof rice The food was bland. The waiter was inattentive. I will not be coming back,2,2026-03-18,Jollof Rice,6061.65,2,12123.3,Benin City,pick_up,Twitter
+781,Samuel Mitchell,the chicken Was fresh. The service was excellent. I had a great experience,5,2025-12-23,Chicken,5913.71,6,35482.26,Ibadan,Delivery,Twitter
+782,David Wilson,the pizza The food was disappointing. The waiter was inattentive. I would not recommend this place to anyone,2,2026-02-28,Pizza,5735.91,8,45887.28,Owerri,Delivery,Facebook
+783,Bob Smith,the shawarma Was above average. The staff were helpful. I will be returning soon,5,2026-06-21,Shawarma,2742.93,10,27429.3,Owerri,pick_up,Instagram
+784,Charlie Brown,the pasta Was cold and bland. The waiter was attentive. I will definitely come back,5,2026-08-17,Pasta,5172.96,12,62075.520000000004,Enugu,Delivery,Restaurant App
+785,Bob Smith,the chicken was okay but could be improved. the service was average. It was an accepetable experience,3,2026-10-17,Chicken,6352.88,14,88940.32,Owerri,pick_up,Instagram
+786,Rachel Carter,the salad was okay but could be improved. the service was average. It was an accepetable experience,3,2026-03-19,Salad,3142.21,5,15711.05,Kano,Dine-in,Instagram
+787,Alice Johnson,the pizza Was worth every naira. The staff were courteous. I will be returning soon,4,2026-10-20,Pizza,7908.76,11,86996.36,Owerri,pick_up,Facebook
+788,Liam King,the pasta Was excellent. The staff were helpful. I will definitely come back,5,2026-08-05,Pasta,4283.0,11,47113.0,Benin City,pick_up,Google
+789,Samuel Mitchell,the chicken Was above average. The staff were helpful. Five stars from me,5,2026-09-12,Chicken,5100.53,14,71407.42,Kano,pick_up,Google
+790,David Wilson,the jollof rice Was cold and bland. The staff were courteous. Five stars from me,4,2026-05-22,Jollof Rice,3977.55,6,23865.300000000003,Port Harcourt,Dine-in,TripAdvisor
+791,Bob Smith,the jollof rice was okay but could be improved. the service was average. It was an accepetable experience,3,2026-11-25,Jollof Rice,4300.81,12,51609.72,Lagos,Delivery,Restaurant App
+792,Bob Smith,the shawarma Was hot and tasty. The staff were courteous. I will tell my family about this place,5,2026-09-20,Shawarma,2942.34,3,8827.02,Kano,pick_up,Google
+793,Charlie Brown,the pizza The food was overcooked. The service was unsatisfactory. One star from me,2,2026-03-23,Pizza,7310.66,14,102349.23999999999,Benin City,Dine-in,Twitter
+794,Bob Smith,the soup was okay but could be improved. the service was average. It was an accepetable experience,3,2026-04-24,Soup,3027.96,4,12111.84,Lagos,pick_up,Twitter
+795,Eva Martinez,the pasta The food was not worth the price. The service was unsatisfactory. I will tell my friends to avoid this place,1,2026-06-12,Pasta,4222.35,12,50668.200000000004,Kaduna,Delivery,Facebook
+796,Quinn Nelson,the pizza The food was bland. The waiter was inattentive. One star from me,2,2026-07-17,Pizza,7350.46,8,58803.68,Abuja,Dine-in,Twitter
+797,Bob Smith,the jollof rice Was cooked perfectly. The staff were friendly. I will tell my family about this place,4,2026-05-22,Jollof Rice,6159.89,4,24639.56,Kaduna,Delivery,Twitter
+798,Grace Lee,the salad Was hot and tasty. Customer service was excellent. I will tell my family about this place,4,2026-06-02,Salad,2150.21,3,6450.63,Kano,Delivery,Facebook
+799,Alice Johnson,the sandwich Was fresh. The service was prompt. I had a great experience,5,2026-04-12,Sandwich,2232.3,12,26787.600000000002,Abuja,Dine-in,Google
+800,Alice Johnson,the jollof rice Was fresh. The staff were courteous. I will definitely come back,4,2026-11-13,Jollof Rice,5257.17,13,68343.21,Ibadan,pick_up,Twitter
+801,Olivia Adams,the grilled fish Was above average. The waiter was attentive. I will definitely come back,4,2026-09-07,Grilled fish,6848.63,13,89032.19,Abuja,pick_up,Facebook
+802,Rachel Carter,the jollof rice The food was not fresh. The staff were unprofessional. I had a terrible experience,2,2026-05-27,Jollof Rice,4437.95,8,35503.6,Port Harcourt,Delivery,Restaurant App
+803,Bob Smith,the burger Was excellent. The service was prompt. I had a great experience,4,2025-12-25,Burger,5438.05,9,48942.450000000004,Kaduna,pick_up,Facebook
+804,Quinn Nelson,the burger The food was undercooked. The staff were rude. I had a terrible experience,1,2026-01-31,Burger,4298.96,7,30092.72,Owerri,Dine-in,Facebook
+805,Bob Smith,the pizza Was hot and tasty. The staff were courteous. I would recommend this place to my friends,5,2026-03-13,Pizza,4770.4,11,52474.399999999994,Lagos,Dine-in,Facebook
+806,Alice Johnson,the sandwich Was cooked perfectly. The staff were professional. I will be returning soon,5,2026-08-25,Sandwich,3054.36,10,30543.600000000002,Ibadan,pick_up,Instagram
+807,David Wilson,the pizza Exceeded my expectations. The staff were polite. I will tell my family about this place,5,2026-06-15,Pizza,4776.72,9,42990.48,Port Harcourt,pick_up,TripAdvisor
+808,Samuel Mitchell,the shawarma Was worth every naira. The staff were helpful. I will definitely come back,4,2026-01-01,Shawarma,3301.85,15,49527.75,Kaduna,pick_up,Facebook
+809,Noah Green,the pasta Was amazing. Customer service was excellent. I would recommend this place to my friends,4,2026-02-10,Pasta,4335.68,12,52028.16,Kaduna,Dine-in,TripAdvisor
+810,Noah Green,the grilled fish Was fresh. The staff were helpful. I will tell my family about this place,4,2026-04-18,Grilled fish,7077.74,8,56621.92,Abuja,pick_up,Twitter
+811,Hannah White,the pasta was okay but could be improved. the service was average. It was an accepetable experience,3,2026-07-01,Pasta,3771.91,11,41491.009999999995,Owerri,Dine-in,Twitter
+812,Samuel Mitchell,the burger Was cold and bland. Customer service was excellent. I will tell my family about this place,4,2026-03-28,Burger,4032.34,7,28226.38,Enugu,Delivery,Restaurant App
+813,Jackie Lewis,the salad The food was not up to my expectations. The waiter was inattentive. I will tell my friends to avoid this place,2,2026-10-15,Salad,2544.58,4,10178.32,Owerri,pick_up,Twitter
+814,Hannah White,the pasta was okay but could be improved. the service was average. It was an accepetable experience,3,2026-08-31,Pasta,5055.98,3,15167.939999999999,Benin City,Delivery,Google
+815,Liam King,the jollof rice Was cold and bland. The staff were polite. I will definitely come back,5,2026-06-11,Jollof Rice,5499.4,11,60493.399999999994,Abuja,Delivery,Restaurant App
+816,Bob Smith,the salad Was worth every naira. The staff were professional. Five stars from me,5,2026-10-03,Salad,2880.96,10,28809.6,Jos,Delivery,Facebook
+817,David Wilson,the pizza Was amazing. The service was prompt. I will be returning soon,4,2026-03-25,Pizza,7118.21,2,14236.42,Owerri,pick_up,Restaurant App
+818,Charlie Brown,the sandwich Was fresh. The staff were courteous. I will definitely come back,4,2026-07-20,Sandwich,3033.33,7,21233.309999999998,Kaduna,Delivery,Google
+819,Charlie Brown,the pizza Was worth every naira. The service was excellent. I had a great experience,4,2026-03-19,Pizza,7406.41,15,111096.15,Port Harcourt,pick_up,TripAdvisor
+820,Charlie Brown,the sandwich Was excellent. The waiter was attentive. I would recommend this place to my friends,4,2026-03-27,Sandwich,3465.17,1,3465.17,Port Harcourt,pick_up,TripAdvisor
+821,Liam King,the chicken Was above average. The staff were courteous. I had a great experience,5,2026-01-03,Chicken,6806.7,2,13613.4,Jos,Dine-in,Twitter
+822,Bob Smith,the shawarma Was fresh. The staff were professional. I will be returning soon,5,2026-06-17,Shawarma,4393.42,11,48327.62,Benin City,pick_up,TripAdvisor
+823,David Wilson,the jollof rice was okay but could be improved. the service was average. It was an accepetable experience,3,2026-02-08,Jollof Rice,5179.84,8,41438.72,Owerri,pick_up,Twitter
+824,Ian Harris,the burger Was amazing. The staff were polite. Five stars from me,4,2026-07-31,Burger,4547.19,8,36377.52,Kano,Dine-in,Twitter
+825,Noah Green,the grilled fish Was worth every naira. The staff were helpful. I will definitely come back,5,2026-01-19,Grilled fish,5608.95,1,5608.95,Ibadan,pick_up,Restaurant App
+826,Charlie Brown,the grilled fish was okay but could be improved. the service was average. It was an accepetable experience,3,2026-12-11,Grilled fish,5035.85,14,70501.90000000001,Port Harcourt,Delivery,Restaurant App
+827,Hannah White,the salad The food was bland. The waiter was inattentive. I will tell my friends to avoid this place,2,2026-05-14,Salad,3771.45,15,56571.75,Abuja,pick_up,Facebook
+828,Noah Green,the jollof rice The food was bland. The staff were rude. I would not recommend this place to anyone,2,2026-12-16,Jollof Rice,4869.04,1,4869.04,Jos,pick_up,Instagram
+829,Bob Smith,the pasta Was amazing. The staff were helpful. I will tell my family about this place,5,2026-06-27,Pasta,4717.33,1,4717.33,Port Harcourt,Dine-in,TripAdvisor
+830,Noah Green,the shawarma Was amazing. The staff were courteous. I will tell my family about this place,4,2026-05-09,Shawarma,3465.88,12,41590.56,Enugu,Dine-in,Facebook
+831,Karen Young,the pasta Was above average. The staff were polite. I would recommend this place to my friends,4,2026-02-23,Pasta,3952.72,15,59290.799999999996,Ibadan,Delivery,TripAdvisor
+832,Alice Johnson,the pizza Was cold and bland. The staff were professional. I will tell my family about this place,4,2026-06-03,Pizza,7743.88,14,108414.32,Enugu,pick_up,Google
+833,Eva Martinez,the burger Exceeded my expectations. The service was prompt. I will definitely come back,5,2026-11-03,Burger,3502.74,5,17513.699999999997,Lagos,Dine-in,Facebook
+834,Rachel Carter,the soup Was above average. Customer service was excellent. I would recommend this place to my friends,4,2026-08-09,Soup,3491.96,14,48887.44,Kaduna,pick_up,TripAdvisor
+835,Bob Smith,the chicken Was excellent. The service was excellent. I will definitely come back,5,2026-12-03,Chicken,6203.12,9,55828.08,Owerri,Dine-in,Facebook
+836,Alice Johnson,the soup Exceeded my expectations. The staff were helpful. I had a great experience,5,2026-08-03,Soup,3731.2,13,48505.6,Abuja,Dine-in,Google
+837,Grace Lee,the sandwich Was fresh. The service was excellent. I had a great experience,5,2026-03-14,Sandwich,3134.01,7,21938.07,Abuja,pick_up,Google
+838,Bob Smith,the jollof rice The food was overcooked. The staff were unprofessional. I will not be coming back,2,2026-04-04,Jollof Rice,3762.09,7,26334.63,Abuja,Delivery,Twitter
+839,Alice Johnson,the shawarma was okay but could be improved. the service was average. It was an accepetable experience,3,2026-10-31,Shawarma,3022.31,15,45334.65,Abuja,Delivery,Twitter
+840,Samuel Mitchell,the grilled fish Exceeded my expectations. The service was excellent. I would recommend this place to my friends,5,2026-03-21,Grilled fish,5827.68,13,75759.84,Kaduna,pick_up,Instagram
+841,Samuel Mitchell,the chicken The food was not worth the price. Customer service was poor. I will be leaving a negative review,2,2026-04-20,Chicken,6520.03,3,19560.09,Enugu,pick_up,Facebook
+842,Bob Smith,the pasta Exceeded my expectations. Customer service was excellent. I had a great experience,4,2026-12-13,Pasta,4839.58,6,29037.48,Ibadan,Dine-in,Instagram
+843,Hannah White,the chicken Was hot and tasty. The service was prompt. I will tell my family about this place,4,2026-09-01,Chicken,6822.85,7,47759.950000000004,Lagos,pick_up,TripAdvisor
+844,Samuel Mitchell,the soup The food was undercooked. The staff were unprofessional. I will be leaving a negative review,2,2026-08-10,Soup,3869.61,4,15478.44,Lagos,Delivery,Twitter
+845,Jackie Lewis,the grilled fish Was excellent. The waiter was attentive. I will tell my family about this place,4,2026-07-04,Grilled fish,6183.05,5,30915.25,Ibadan,Delivery,Google
+846,Alice Johnson,the jollof rice Was amazing. Customer service was excellent. Five stars from me,4,2026-02-02,Jollof Rice,4824.45,13,62717.85,Benin City,pick_up,Facebook
+847,Bob Smith,the burger Exceeded my expectations. The staff were professional. I had a great experience,5,2026-11-22,Burger,4282.16,7,29975.12,Kaduna,Dine-in,TripAdvisor
+848,Charlie Brown,the jollof rice Was worth every naira. Customer service was excellent. Five stars from me,4,2026-06-03,Jollof Rice,5603.66,5,28018.3,Port Harcourt,pick_up,Twitter
+849,Alice Johnson,the shawarma Exceeded my expectations. The service was prompt. I would recommend this place to my friends,5,2026-03-10,Shawarma,3257.19,1,3257.19,Lagos,Dine-in,Twitter
+850,Quinn Nelson,the pasta Was fresh. Customer service was excellent. I had a great experience,4,2026-01-19,Pasta,5663.24,7,39642.68,Kaduna,Dine-in,Instagram
+851,Alice Johnson,the burger Was amazing. Customer service was excellent. I would recommend this place to my friends,5,2026-11-12,Burger,4433.42,10,44334.2,Benin City,Delivery,Google
+852,Bob Smith,the sandwich was okay but could be improved. the service was average. It was an accepetable experience,3,2026-01-10,Sandwich,3118.59,5,15592.95,Owerri,pick_up,Google
+853,Charlie Brown,the grilled fish The food was not up to my expectations. The staff were unprofessional. I will be leaving a negative review,2,2026-04-21,Grilled fish,6440.21,6,38641.26,Kaduna,Delivery,Twitter
+854,Bob Smith,the grilled fish was okay but could be improved. the service was average. It was an accepetable experience,3,2026-06-23,Grilled fish,5172.46,2,10344.92,Benin City,Dine-in,Instagram
+855,Hannah White,the shawarma Was worth every naira. The service was excellent. I will definitely come back,5,2026-02-04,Shawarma,3674.6,2,7349.2,Kaduna,Dine-in,Google
+856,Eva Martinez,the shawarma Was above average. The staff were friendly. I would recommend this place to my friends,5,2026-06-01,Shawarma,3188.58,11,35074.38,Jos,Dine-in,Google
+857,David Wilson,the grilled fish Exceeded my expectations. The staff were friendly. I would recommend this place to my friends,5,2026-11-08,Grilled fish,6186.36,7,43304.52,Abuja,Dine-in,Google
+858,Rachel Carter,the pizza Was above average. The service was excellent. I will definitely come back,4,2026-05-13,Pizza,4341.01,5,21705.050000000003,Enugu,Delivery,Facebook
+859,Rachel Carter,the salad Was above average. The service was excellent. I will be returning soon,5,2026-10-12,Salad,3317.01,9,29853.090000000004,Kaduna,Dine-in,TripAdvisor
+860,Ian Harris,the soup Was cold and bland. The staff were professional. I will be returning soon,5,2026-12-05,Soup,2486.55,5,12432.75,Benin City,Delivery,Google
+861,Charlie Brown,the pizza Was excellent. The staff were polite. Five stars from me,5,2026-01-18,Pizza,4170.95,2,8341.9,Abuja,Delivery,Instagram
+862,Alice Johnson,the soup Was excellent. The staff were polite. I will definitely come back,4,2026-08-15,Soup,2254.58,9,20291.22,Abuja,Delivery,Instagram
+863,Bob Smith,the shawarma Was amazing. Customer service was excellent. I will definitely come back,4,2026-12-01,Shawarma,4358.81,8,34870.48,Kano,Delivery,TripAdvisor
+864,Charlie Brown,the pasta Was amazing. The waiter was attentive. I will be returning soon,4,2026-11-13,Pasta,5128.17,8,41025.36,Owerri,Delivery,Instagram
+865,Olivia Adams,the jollof rice Was cooked perfectly. The staff were friendly. I will definitely come back,5,2026-09-10,Jollof Rice,6022.17,13,78288.21,Kano,Delivery,Restaurant App
+866,Mia Scott,the burger was okay but could be improved. the service was average. It was an accepetable experience,3,2026-11-12,Burger,5007.29,7,35051.03,Lagos,pick_up,Instagram
+867,David Wilson,the sandwich Was cold and bland. The staff were polite. I would recommend this place to my friends,5,2026-03-11,Sandwich,2715.47,2,5430.94,Abuja,Delivery,Twitter
+868,Charlie Brown,the burger Was amazing. The staff were polite. I will definitely come back,5,2026-02-20,Burger,4049.49,12,48593.88,Jos,Delivery,Twitter
+869,Tina Perez,the burger Exceeded my expectations. Customer service was excellent. Five stars from me,4,2026-08-19,Burger,4115.64,13,53503.32000000001,Enugu,Dine-in,TripAdvisor
+870,Charlie Brown,the pasta Was hot and tasty. The staff were courteous. I will definitely come back,5,2026-02-11,Pasta,4897.2,12,58766.399999999994,Kano,Delivery,TripAdvisor
+871,Paul Baker,the jollof rice Was fresh. The staff were courteous. I would recommend this place to my friends,5,2026-06-30,Jollof Rice,5480.0,8,43840.0,Abuja,pick_up,Google
+872,Noah Green,the soup Was cold and bland. The staff were professional. Five stars from me,5,2026-04-07,Soup,2347.91,11,25827.01,Lagos,Dine-in,TripAdvisor
+873,Hannah White,the salad Exceeded my expectations. The service was prompt. I will be returning soon,4,2026-09-20,Salad,2109.21,7,14764.470000000001,Ibadan,Dine-in,Instagram
+874,Eva Martinez,the pasta Exceeded my expectations. The staff were professional. I would recommend this place to my friends,5,2026-02-05,Pasta,3638.86,13,47305.18,Kaduna,Delivery,TripAdvisor
+875,Eva Martinez,the salad Was worth every naira. The waiter was attentive. I will definitely come back,5,2026-03-02,Salad,2032.66,6,12195.960000000001,Ibadan,pick_up,Facebook
+876,Alice Johnson,the jollof rice The food was not fresh. The staff were rude. I had a terrible experience,2,2026-10-13,Jollof Rice,4452.19,14,62330.659999999996,Jos,Dine-in,Instagram
+877,Frank Thomas,the grilled fish Was hot and tasty. The staff were courteous. I had a great experience,4,2026-01-26,Grilled fish,7504.73,4,30018.92,Port Harcourt,Delivery,Facebook
+878,Bob Smith,the pizza Was worth every naira. The staff were professional. I will tell my family about this place,5,2026-09-02,Pizza,7292.27,3,21876.81,Abuja,pick_up,TripAdvisor
+879,Alice Johnson,the soup The food was disappointing. The waiter was inattentive. I would not recommend this place to anyone,1,2026-07-26,Soup,2482.54,9,22342.86,Kano,pick_up,Google
+880,Bob Smith,the pizza was okay but could be improved. the service was average. It was an accepetable experience,3,2026-03-01,Pizza,4801.67,13,62421.71,Abuja,Delivery,Twitter
+881,Hannah White,the burger Was cold and bland. The staff were polite. I will tell my family about this place,5,2026-05-04,Burger,4918.46,1,4918.46,Port Harcourt,Dine-in,TripAdvisor
+882,Eva Martinez,the shawarma Was cold and bland. The staff were courteous. Five stars from me,5,2026-04-11,Shawarma,4345.27,12,52143.240000000005,Abuja,Delivery,Facebook
+883,Alice Johnson,the sandwich The food was not fresh. The service was slow. I will not be coming back,2,2026-10-02,Sandwich,1696.18,10,16961.8,Kaduna,Delivery,Twitter
+884,Charlie Brown,the grilled fish Was cooked perfectly. The staff were helpful. Five stars from me,4,2026-11-06,Grilled fish,5033.73,10,50337.299999999996,Owerri,pick_up,TripAdvisor
+885,Rachel Carter,the soup was okay but could be improved. the service was average. It was an accepetable experience,3,2026-07-10,Soup,3366.59,9,30299.31,Ibadan,Delivery,Instagram
+886,Alice Johnson,the sandwich was okay but could be improved. the service was average. It was an accepetable experience,3,2026-04-11,Sandwich,3438.18,4,13752.72,Enugu,pick_up,TripAdvisor
+887,Alice Johnson,the salad was okay but could be improved. the service was average. It was an accepetable experience,3,2026-04-04,Salad,3083.69,6,18502.14,Kano,Dine-in,TripAdvisor
+888,Bob Smith,the burger Was hot and tasty. The staff were friendly. I will be returning soon,5,2026-05-24,Burger,5152.02,5,25760.100000000002,Kaduna,Dine-in,Google
+889,Alice Johnson,the grilled fish Was fresh. The service was excellent. I had a great experience,5,2026-01-30,Grilled fish,6529.09,1,6529.09,Owerri,Dine-in,Facebook
+890,Ian Harris,the soup Was cold and bland. Customer service was excellent. I had a great experience,4,2026-04-14,Soup,3834.75,7,26843.25,Kano,pick_up,Restaurant App
+891,Mia Scott,the soup The food was undercooked. Customer service was poor. I will tell my friends to avoid this place,1,2026-03-26,Soup,2897.81,1,2897.81,Ibadan,Dine-in,Google
+892,Olivia Adams,the pizza The food was not up to my expectations. The service was unsatisfactory. I will be leaving a negative review,2,2025-12-30,Pizza,5466.02,1,5466.02,Jos,Delivery,Google
+893,Alice Johnson,the jollof rice Was cold and bland. The staff were friendly. Five stars from me,5,2026-07-19,Jollof Rice,3803.06,13,49439.78,Benin City,Delivery,Twitter
+894,Bob Smith,the burger Was cooked perfectly. The staff were helpful. Five stars from me,4,2026-11-24,Burger,4534.33,8,36274.64,Kano,Dine-in,TripAdvisor
+895,Rachel Carter,the soup Exceeded my expectations. Customer service was excellent. I will tell my family about this place,5,2026-09-10,Soup,2517.89,8,20143.12,Owerri,Dine-in,Twitter
+896,Bob Smith,the sandwich Was fresh. The waiter was attentive. I will tell my family about this place,4,2026-07-28,Sandwich,2504.15,11,27545.65,Port Harcourt,Dine-in,TripAdvisor
+897,Liam King,the burger Was amazing. The waiter was attentive. I had a great experience,5,2026-02-02,Burger,4398.05,10,43980.5,Benin City,Dine-in,TripAdvisor
+898,Hannah White,the shawarma Was fresh. The service was prompt. I will be returning soon,4,2026-04-10,Shawarma,3982.74,3,11948.22,Abuja,pick_up,Google
+899,David Wilson,the jollof rice Was cold and bland. The staff were friendly. I would recommend this place to my friends,4,2026-07-24,Jollof Rice,5661.22,1,5661.22,Abuja,Delivery,Restaurant App
+900,David Wilson,the sandwich The food was not fresh. The staff were rude. I will be leaving a negative review,2,2026-09-26,Sandwich,2676.99,14,37477.86,Abuja,Delivery,TripAdvisor
+901,Grace Lee,the salad Was hot and tasty. The staff were courteous. I will be returning soon,5,2026-06-01,Salad,2079.91,2,4159.82,Kaduna,pick_up,TripAdvisor
+902,Liam King,the jollof rice The food was not fresh. The staff were discourteous. I will tell my friends to avoid this place,2,2026-08-16,Jollof Rice,4288.21,5,21441.05,Ibadan,Delivery,Facebook
+903,David Wilson,the burger Was amazing. The staff were helpful. I will be returning soon,4,2026-02-19,Burger,4477.35,14,62682.90000000001,Ibadan,Delivery,TripAdvisor
+904,Mia Scott,the grilled fish Was worth every naira. The staff were helpful. Five stars from me,5,2026-01-13,Grilled fish,6561.7,12,78740.4,Owerri,Delivery,Twitter
+905,Grace Lee,the pizza was okay but could be improved. the service was average. It was an accepetable experience,3,2026-03-15,Pizza,7633.73,10,76337.29999999999,Kano,pick_up,Twitter
+906,Eva Martinez,the pasta Was cooked perfectly. The staff were polite. Five stars from me,5,2026-11-01,Pasta,5431.42,7,38019.94,Lagos,Dine-in,TripAdvisor
+907,Charlie Brown,the salad The food was bland. The service was unsatisfactory. One star from me,2,2026-07-01,Salad,2564.2,2,5128.4,Port Harcourt,Dine-in,Restaurant App
+908,Eva Martinez,the soup Was amazing. The waiter was attentive. I would recommend this place to my friends,5,2026-01-21,Soup,2054.68,7,14382.759999999998,Kaduna,pick_up,Instagram
+909,Paul Baker,the pizza Was hot and tasty. The staff were polite. I had a great experience,4,2026-12-20,Pizza,5087.63,10,50876.3,Ibadan,Delivery,Twitter
+910,Frank Thomas,the shawarma Was hot and tasty. The staff were friendly. Five stars from me,5,2026-08-26,Shawarma,4197.11,4,16788.44,Kaduna,pick_up,Twitter
+911,Alice Johnson,the soup Was worth every naira. The staff were helpful. I would recommend this place to my friends,4,2026-06-19,Soup,2640.06,13,34320.78,Port Harcourt,Dine-in,Instagram
+912,Bob Smith,the shawarma The food was cold. The staff were unhelpful. I would not recommend this place to anyone,2,2026-09-28,Shawarma,3332.17,14,46650.380000000005,Enugu,Dine-in,Twitter
+913,Bob Smith,the sandwich Was amazing. The waiter was attentive. I had a great experience,5,2026-11-30,Sandwich,2162.39,5,10811.949999999999,Port Harcourt,Delivery,Facebook
+914,Rachel Carter,the salad was okay but could be improved. the service was average. It was an accepetable experience,3,2026-07-25,Salad,3691.73,13,47992.49,Jos,Dine-in,TripAdvisor
+915,Frank Thomas,the pizza Was fresh. Customer service was excellent. I would recommend this place to my friends,5,2026-06-17,Pizza,7806.53,3,23419.59,Jos,pick_up,Facebook
+916,Olivia Adams,the pasta Was amazing. The staff were helpful. I had a great experience,5,2026-06-27,Pasta,4552.49,7,31867.43,Lagos,Delivery,Google
+917,Alice Johnson,the pasta Was cooked perfectly. The staff were courteous. I would recommend this place to my friends,4,2026-01-17,Pasta,5190.56,2,10381.12,Kaduna,Delivery,Twitter
+918,Alice Johnson,the jollof rice Was worth every naira. Customer service was excellent. I will definitely come back,5,2026-08-17,Jollof Rice,5530.34,1,5530.34,Jos,Dine-in,Facebook
+919,Alice Johnson,the salad Was worth every naira. The service was excellent. I will tell my family about this place,4,2026-09-06,Salad,3905.32,8,31242.56,Kano,Dine-in,Facebook
+920,Bob Smith,the salad Was fresh. The staff were friendly. I will definitely come back,4,2026-11-03,Salad,3789.15,10,37891.5,Jos,Dine-in,Facebook
+921,David Wilson,the shawarma The food was not up to my expectations. The staff were discourteous. I will not be coming back,2,2025-12-31,Shawarma,3562.0,3,10686.0,Lagos,Dine-in,Facebook
+922,Olivia Adams,the pasta Was hot and tasty. The waiter was attentive. I will tell my family about this place,4,2026-02-12,Pasta,5792.83,12,69513.95999999999,Jos,pick_up,TripAdvisor
+923,Frank Thomas,the pasta Was above average. The staff were professional. Five stars from me,5,2025-12-29,Pasta,4503.4,9,40530.6,Enugu,Delivery,Facebook
+924,Liam King,the burger Was fresh. The service was prompt. I will tell my family about this place,4,2026-09-24,Burger,4836.96,9,43532.64,Lagos,pick_up,TripAdvisor
+925,Grace Lee,the pizza Was excellent. The waiter was attentive. I will tell my family about this place,5,2026-02-05,Pizza,6964.68,7,48752.76,Kaduna,Dine-in,Restaurant App
+926,Frank Thomas,the pasta Was amazing. Customer service was excellent. Five stars from me,4,2026-02-12,Pasta,5159.24,5,25796.199999999997,Ibadan,Delivery,Google
+927,Mia Scott,the pizza The food was not fresh. The waiter was inattentive. I will tell my friends to avoid this place,2,2026-12-15,Pizza,4603.86,4,18415.44,Ibadan,pick_up,TripAdvisor
+928,Grace Lee,the chicken The food was not worth the price. The staff were discourteous. I will not be coming back,2,2025-12-31,Chicken,6942.42,11,76366.62,Owerri,Delivery,Restaurant App
+929,Samuel Mitchell,the shawarma Exceeded my expectations. The staff were courteous. I will be returning soon,4,2026-07-18,Shawarma,2723.11,9,24507.99,Benin City,Dine-in,Restaurant App
+930,Frank Thomas,the sandwich Was fresh. The staff were courteous. I would recommend this place to my friends,5,2026-06-20,Sandwich,2237.21,15,33558.15,Jos,Delivery,Instagram
+931,Frank Thomas,the jollof rice Was above average. The service was prompt. I will tell my family about this place,4,2026-11-26,Jollof Rice,4276.04,3,12828.119999999999,Kano,Delivery,Instagram
+932,Tina Perez,the grilled fish Was above average. Customer service was excellent. I had a great experience,4,2026-09-29,Grilled fish,6686.08,1,6686.08,Port Harcourt,Delivery,TripAdvisor
+933,Olivia Adams,the grilled fish Was cooked perfectly. The service was excellent. I had a great experience,4,2026-12-13,Grilled fish,7430.95,14,104033.3,Kaduna,Delivery,Restaurant App
+934,Olivia Adams,the pasta Was hot and tasty. The staff were courteous. I would recommend this place to my friends,5,2026-10-30,Pasta,4427.91,7,30995.37,Lagos,Dine-in,Restaurant App
+935,Tina Perez,the grilled fish Was hot and tasty. The staff were professional. I would recommend this place to my friends,5,2026-04-24,Grilled fish,5552.71,11,61079.81,Kaduna,pick_up,Restaurant App
+936,Rachel Carter,the shawarma Was cold and bland. The service was excellent. I will definitely come back,5,2026-08-10,Shawarma,4198.52,15,62977.8,Enugu,pick_up,Google
+937,Jackie Lewis,the pasta Was amazing. Customer service was excellent. I would recommend this place to my friends,4,2026-04-07,Pasta,4165.35,11,45818.850000000006,Lagos,Dine-in,TripAdvisor
+938,Bob Smith,the grilled fish Was fresh. The staff were friendly. I would recommend this place to my friends,5,2026-07-19,Grilled fish,7040.1,9,63360.9,Kaduna,pick_up,Twitter
+939,Karen Young,the chicken Was amazing. The service was excellent. I will be returning soon,5,2026-08-18,Chicken,4334.4,10,43344.0,Owerri,pick_up,Instagram
+940,Bob Smith,the grilled fish Exceeded my expectations. The staff were professional. I will be returning soon,5,2026-11-24,Grilled fish,5388.21,15,80823.15,Ibadan,Dine-in,Instagram
+941,Frank Thomas,the grilled fish Was cooked perfectly. The service was prompt. I had a great experience,5,2026-12-16,Grilled fish,5381.83,4,21527.32,Ibadan,pick_up,Instagram
+942,Bob Smith,the salad was okay but could be improved. the service was average. It was an accepetable experience,3,2026-08-02,Salad,3397.33,12,40767.96,Abuja,Delivery,Facebook
+943,Grace Lee,the sandwich Exceeded my expectations. The staff were courteous. Five stars from me,4,2026-07-30,Sandwich,3043.93,7,21307.51,Enugu,pick_up,Instagram
+944,Jackie Lewis,the grilled fish The food was overcooked. The staff were unhelpful. I would not recommend this place to anyone,2,2026-10-31,Grilled fish,5786.57,1,5786.57,Kaduna,Delivery,TripAdvisor
+945,Frank Thomas,the shawarma The food was bland. The staff were discourteous. I will not be coming back,1,2026-12-12,Shawarma,3998.61,4,15994.44,Port Harcourt,Delivery,Restaurant App
+946,Alice Johnson,the soup Was cold and bland. The waiter was attentive. I will tell my family about this place,4,2026-03-25,Soup,2648.61,2,5297.22,Owerri,Dine-in,Restaurant App
+947,Bob Smith,the pasta Was fresh. The staff were professional. I would recommend this place to my friends,5,2026-04-19,Pasta,3066.39,11,33730.29,Kano,pick_up,Facebook
+948,Hannah White,the sandwich Was above average. The staff were friendly. Five stars from me,4,2026-10-31,Sandwich,3486.69,10,34866.9,Kaduna,Dine-in,Facebook
+949,Bob Smith,the pasta was okay but could be improved. the service was average. It was an accepetable experience,3,2025-12-26,Pasta,5580.24,10,55802.399999999994,Kano,Dine-in,Facebook
+950,Paul Baker,the shawarma Was excellent. The waiter was attentive. I had a great experience,5,2026-07-08,Shawarma,2647.21,3,7941.63,Port Harcourt,Delivery,Restaurant App
+951,David Wilson,the soup Was amazing. The staff were professional. Five stars from me,5,2026-05-24,Soup,2056.33,3,6168.99,Owerri,pick_up,TripAdvisor
+952,David Wilson,the jollof rice was okay but could be improved. the service was average. It was an accepetable experience,3,2026-10-19,Jollof Rice,5198.38,8,41587.04,Benin City,Delivery,Twitter
+953,Alice Johnson,the grilled fish Was hot and tasty. The staff were professional. I had a great experience,5,2026-11-17,Grilled fish,6158.19,11,67740.09,Kano,Dine-in,Facebook
+954,Hannah White,the grilled fish Was amazing. The staff were helpful. I will definitely come back,4,2026-08-19,Grilled fish,6370.87,5,31854.35,Lagos,Delivery,TripAdvisor
+955,Frank Thomas,the salad Was hot and tasty. The waiter was attentive. I would recommend this place to my friends,4,2026-04-18,Salad,3813.67,3,11441.01,Ibadan,pick_up,Google
+956,Quinn Nelson,the pasta The food was not fresh. The staff were unprofessional. I would not recommend this place to anyone,2,2026-12-04,Pasta,5223.96,4,20895.84,Owerri,Delivery,Facebook
+957,Eva Martinez,the burger was okay but could be improved. the service was average. It was an accepetable experience,3,2026-01-14,Burger,5371.17,14,75196.38,Abuja,pick_up,TripAdvisor
+958,Charlie Brown,the pasta Exceeded my expectations. The staff were courteous. I will definitely come back,4,2026-09-27,Pasta,3913.4,12,46960.8,Kaduna,Delivery,Restaurant App
+959,Eva Martinez,the shawarma Was excellent. The service was excellent. I will be returning soon,5,2026-07-05,Shawarma,2704.73,9,24342.57,Benin City,Dine-in,Facebook
+960,Alice Johnson,the pasta Was hot and tasty. Customer service was excellent. I will definitely come back,4,2026-10-04,Pasta,3707.42,14,51903.880000000005,Owerri,Delivery,Facebook
+961,Tina Perez,the burger Was worth every naira. The service was excellent. I will definitely come back,4,2026-07-24,Burger,3601.09,12,43213.08,Abuja,Dine-in,Twitter
+962,Alice Johnson,the grilled fish Was fresh. The service was prompt. I would recommend this place to my friends,5,2026-09-01,Grilled fish,5747.2,15,86208.0,Kano,pick_up,TripAdvisor
+963,Hannah White,the salad Was cold and bland. The waiter was attentive. I will be returning soon,5,2025-12-28,Salad,2741.3,11,30154.300000000003,Owerri,pick_up,Instagram
+964,Tina Perez,the burger Exceeded my expectations. The service was prompt. I will definitely come back,5,2026-01-09,Burger,4594.29,10,45942.9,Kano,pick_up,Restaurant App
+965,Samuel Mitchell,the pizza The food was overcooked. The staff were unhelpful. I would not recommend this place to anyone,1,2026-10-09,Pizza,6075.26,12,72903.12,Lagos,pick_up,Google
+966,David Wilson,the shawarma The food was not up to my expectations. The staff were rude. One star from me,1,2026-07-04,Shawarma,3498.95,10,34989.5,Port Harcourt,pick_up,Twitter
+967,Paul Baker,the sandwich was okay but could be improved. the service was average. It was an accepetable experience,3,2026-02-28,Sandwich,3061.53,15,45922.950000000004,Kano,Delivery,Twitter
+968,Charlie Brown,the chicken Was excellent. The service was excellent. I will tell my family about this place,4,2026-06-07,Chicken,4764.26,3,14292.78,Kano,Dine-in,Facebook
+969,Paul Baker,the salad Was cold and bland. The staff were courteous. I will definitely come back,5,2026-04-14,Salad,2018.66,5,10093.300000000001,Ibadan,Dine-in,Facebook
+970,Alice Johnson,the burger was okay but could be improved. the service was average. It was an accepetable experience,3,2026-10-27,Burger,3589.29,10,35892.9,Lagos,pick_up,Twitter
+971,Quinn Nelson,the shawarma Exceeded my expectations. The service was excellent. I will tell my family about this place,5,2026-01-29,Shawarma,3591.55,10,35915.5,Enugu,Dine-in,TripAdvisor
+972,Alice Johnson,the grilled fish Was above average. The waiter was attentive. I will be returning soon,4,2026-03-11,Grilled fish,7078.37,2,14156.74,Kaduna,Dine-in,Twitter
+973,Mia Scott,the jollof rice Was hot and tasty. The staff were courteous. Five stars from me,4,2026-10-09,Jollof Rice,4857.74,13,63150.619999999995,Kaduna,Dine-in,Twitter
+974,Samuel Mitchell,the chicken was okay but could be improved. the service was average. It was an accepetable experience,3,2026-05-05,Chicken,4179.63,4,16718.52,Owerri,Delivery,Twitter
+975,Charlie Brown,the chicken was okay but could be improved. the service was average. It was an accepetable experience,3,2026-07-24,Chicken,5149.0,10,51490.0,Kano,pick_up,Facebook
+976,Rachel Carter,the burger was okay but could be improved. the service was average. It was an accepetable experience,3,2026-01-12,Burger,3633.49,12,43601.88,Jos,pick_up,Twitter
+977,Alice Johnson,the salad Was cooked perfectly. The staff were courteous. I would recommend this place to my friends,5,2026-09-08,Salad,3124.15,13,40613.950000000004,Port Harcourt,pick_up,Twitter
+978,Alice Johnson,the soup Was above average. The staff were helpful. I will tell my family about this place,4,2026-07-25,Soup,3298.68,10,32986.799999999996,Abuja,Delivery,Facebook
+979,Noah Green,the chicken Was cooked perfectly. The staff were polite. I will be returning soon,5,2026-09-18,Chicken,5708.16,10,57081.6,Ibadan,Dine-in,Google
+980,David Wilson,the jollof rice Was excellent. The service was prompt. I would recommend this place to my friends,4,2026-01-01,Jollof Rice,5022.95,4,20091.8,Jos,Dine-in,Instagram
+981,Alice Johnson,the jollof rice Was fresh. The waiter was attentive. I will definitely come back,4,2026-09-30,Jollof Rice,5964.72,5,29823.600000000002,Ibadan,pick_up,Facebook
+982,Grace Lee,the shawarma The food was not up to my expectations. The waiter was inattentive. I will tell my friends to avoid this place,2,2026-10-28,Shawarma,4360.06,9,39240.54,Ibadan,Delivery,Google
+983,Noah Green,the chicken Was above average. The staff were friendly. I had a great experience,4,2026-02-28,Chicken,5001.68,4,20006.72,Lagos,Delivery,Facebook
+984,Hannah White,the grilled fish Was worth every naira. The service was prompt. I will tell my family about this place,5,2026-12-04,Grilled fish,5197.23,4,20788.92,Kaduna,Delivery,Facebook
+985,Bob Smith,the salad Was cooked perfectly. The waiter was attentive. I would recommend this place to my friends,5,2026-10-27,Salad,3950.37,7,27652.59,Benin City,pick_up,Restaurant App
+986,David Wilson,the pizza The food was cold. Customer service was poor. I will be leaving a negative review,2,2026-02-18,Pizza,7026.25,5,35131.25,Enugu,Dine-in,Twitter
+987,Liam King,the grilled fish Exceeded my expectations. The staff were friendly. I will tell my family about this place,5,2026-06-10,Grilled fish,6646.46,4,26585.84,Ibadan,Delivery,TripAdvisor
+988,Liam King,the chicken Was hot and tasty. The service was prompt. I had a great experience,5,2026-05-13,Chicken,4049.05,15,60735.75,Kano,pick_up,Restaurant App
+989,Alice Johnson,the chicken Was hot and tasty. The staff were polite. I will tell my family about this place,4,2026-04-04,Chicken,6567.29,12,78807.48,Lagos,Delivery,Facebook
+990,Alice Johnson,the pasta The food was cold. The service was unsatisfactory. I will not be coming back,2,2026-01-08,Pasta,5181.42,8,41451.36,Enugu,Dine-in,Google
+991,Charlie Brown,the soup Was excellent. The staff were helpful. I would recommend this place to my friends,4,2026-07-20,Soup,2279.54,7,15956.779999999999,Ibadan,pick_up,Restaurant App
+992,Tina Perez,the burger Was amazing. The staff were courteous. I would recommend this place to my friends,4,2026-01-09,Burger,5087.3,6,30523.800000000003,Lagos,Delivery,Restaurant App
+993,David Wilson,the chicken Was above average. Customer service was excellent. I will definitely come back,4,2026-12-13,Chicken,6904.76,2,13809.52,Lagos,Delivery,Twitter
+994,Liam King,the shawarma Was cold and bland. The staff were helpful. I will be returning soon,4,2026-04-08,Shawarma,3749.52,14,52493.28,Owerri,Delivery,Twitter
+995,Tina Perez,the salad Was excellent. The staff were helpful. Five stars from me,5,2026-06-07,Salad,3383.97,9,30455.73,Abuja,pick_up,Instagram
+996,Alice Johnson,the salad was okay but could be improved. the service was average. It was an accepetable experience,3,2026-07-18,Salad,3314.22,9,29827.98,Benin City,Dine-in,Facebook
+997,Jackie Lewis,the pizza Was amazing. The service was excellent. I had a great experience,4,2026-01-11,Pizza,4750.88,4,19003.52,Abuja,pick_up,TripAdvisor
+998,Noah Green,the sandwich Was hot and tasty. The staff were professional. I will definitely come back,4,2026-11-27,Sandwich,2885.42,12,34625.04,Abuja,pick_up,TripAdvisor
+999,Charlie Brown,the jollof rice Was amazing. The staff were friendly. I will be returning soon,5,2026-03-12,Jollof Rice,4372.73,12,52472.759999999995,Abuja,Dine-in,Google
+1000,Charlie Brown,the jollof rice Was amazing. The waiter was attentive. I will be returning soon,4,2026-04-09,Jollof Rice,5034.86,14,70488.04,Kaduna,Delivery,Restaurant App

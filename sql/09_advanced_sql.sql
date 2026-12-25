@@ -428,6 +428,7 @@ WITH monthly_repeat AS (
 SELECT 
     ROW_NUMBER() OVER (ORDER BY DATE_TRUNC('month', r.review_date)::date) AS row_num,
     DATE_TRUNC('month', r.review_date)::date AS month,
+    restaurant_location,
     ROUND(SUM(sum_meal_ordered),2) AS total_revenue,
     COUNT(*)                       AS total_orders,
     SUM(number_ordered)            AS total_meals_sold,
@@ -444,7 +445,8 @@ SELECT
    FROM restaurant_reviews r
    LEFT JOIN monthly_repeat m 
    ON m.month = DATE_TRUNC('month', r.review_date)::date
-   GROUP BY DATE_TRUNC('month', r.review_date)::date, m.repeat_customers;
+   GROUP BY DATE_TRUNC('month', r.review_date)::date, m.repeat_customers,
+   r.restaurant_location;
 SELECT * FROM executive_dashboard_kpis;
 --=============================================================
 -- : ADVANCED SQL 24
@@ -482,7 +484,8 @@ WITH customer_spend AS (
         ROUND(SUM(sum_meal_ordered),2) AS total_spent,
         COUNT(*) AS total_orders,
         SUM(number_ordered) AS total_meals_ordered,
-        ROUND(AVG(sum_meal_ordered),2) AS avg_meal_ordered
+        ROUND(AVG(sum_meal_ordered),2) AS avg_meal_ordered,
+        COUNT(DISTINCT customer_name)            AS unique_customer
     FROM restaurant_reviews
     GROUP BY 1,
         customer_name
@@ -500,6 +503,7 @@ ROW_NUMBER() OVER (ORDER BY month, total_spent DESC) AS row_num,
     total_spent,
     total_orders,
     total_meals_ordered,
+    unique_customer,
     CASE spending_quartile
         WHEN 1 THEN 'Platinum'
         WHEN 2 THEN 'Gold'
@@ -551,6 +555,7 @@ GROUP BY
 -- : ADVANCED SQL 26
 -- : Create a location dashboard
 --=============================================================
+DROP VIEW IF EXISTS location_dashboard;
 CREATE VIEW location_dashboard AS
 SELECT
 ROW_NUMBER() OVER( 
